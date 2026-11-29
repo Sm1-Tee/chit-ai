@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-11-29T02:33:21.746Z",
+			"release": "Цвет волшебства",
+			"tag": "Tsvet_volshebstva",
+			"asset": "Tsvet_volshebstva-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-11-29T02:33:21.746Z",
+			"release": "Рыцарь Семи Королевств",
+			"tag": "Rytsar_Semi_Korolevstv",
+			"asset": "Rytsar_Semi_Korolevstv-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
 			"at": "2026-11-28T21:29:56.551Z",
 			"release": "Трудно быть богом",
 			"tag": "Трудно_быть_богом",
@@ -3079,8 +3097,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-11-28T21:29:56.551Z",
-	"total": 442,
+	"updatedAt": "2026-11-29T02:33:21.746Z",
+	"total": 444,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -3294,15 +3312,15 @@
 			"total": 6
 		},
 		{
-			"tag": "Molchanie_yagnyat",
-			"release": "Молчание ягнят",
-			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 5
-		},
-		{
 			"tag": "Rytsar_Semi_Korolevstv",
 			"release": "Рыцарь Семи Королевств",
 			"publishedAt": "2026-05-10T13:41:44Z",
+			"total": 6
+		},
+		{
+			"tag": "Molchanie_yagnyat",
+			"release": "Молчание ягнят",
+			"publishedAt": "2026-10-01T20:17:08Z",
 			"total": 5
 		},
 		{
@@ -3330,16 +3348,16 @@
 			"total": 3
 		},
 		{
+			"tag": "Tsvet_volshebstva",
+			"release": "Цвет волшебства",
+			"publishedAt": "2026-05-10T14:51:24Z",
+			"total": 3
+		},
+		{
 			"tag": "Portret_Doriana_Greya",
 			"release": "Портрет Дориана Грея",
 			"publishedAt": "2026-05-10T14:39:46Z",
 			"total": 3
-		},
-		{
-			"tag": "Tsvet_volshebstva",
-			"release": "Цвет волшебства",
-			"publishedAt": "2026-05-10T14:51:24Z",
-			"total": 2
 		},
 		{
 			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
