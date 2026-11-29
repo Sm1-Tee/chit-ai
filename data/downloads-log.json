@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-11-29T19:29:06.470Z",
+			"release": "Портрет Дориана Грея",
+			"tag": "Portret_Doriana_Greya",
+			"asset": "Portret_Doriana_Greya-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
 			"at": "2026-11-29T11:26:24.374Z",
 			"release": "Молчание ягнят",
 			"tag": "Molchanie_yagnyat",
@@ -3133,8 +3142,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-11-29T11:26:24.374Z",
-	"total": 448,
+	"updatedAt": "2026-11-29T19:29:06.470Z",
+	"total": 449,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -3384,15 +3393,15 @@
 			"total": 4
 		},
 		{
-			"tag": "Tsvet_volshebstva",
-			"release": "Цвет волшебства",
-			"publishedAt": "2026-05-10T14:51:24Z",
-			"total": 3
-		},
-		{
 			"tag": "Portret_Doriana_Greya",
 			"release": "Портрет Дориана Грея",
 			"publishedAt": "2026-05-10T14:39:46Z",
+			"total": 4
+		},
+		{
+			"tag": "Tsvet_volshebstva",
+			"release": "Цвет волшебства",
+			"publishedAt": "2026-05-10T14:51:24Z",
 			"total": 3
 		},
 		{
