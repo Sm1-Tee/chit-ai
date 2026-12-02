@@ -1,6 +1,204 @@
 {
 	"events": [
 		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Молчание ягнят",
+			"tag": "Molchanie_yagnyat",
+			"asset": "Molchanie-yagnyat-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Последний страж",
+			"tag": "Последний_страж",
+			"asset": "Posledniy-Strazh-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Рождение Орды",
+			"tag": "warcraft",
+			"asset": "Rozhdenie-ordy-COLOr.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 12
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Престиж",
+			"tag": "Prestij",
+			"asset": "Prestij-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Тени сгущаются",
+			"tag": "Тени_сгущаются",
+			"asset": "Teni-sgushchayutsya-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Пламя и кровь. Кровь драконов",
+			"tag": "Пламя-и-кровь-Кровь-драконов",
+			"asset": "Plamya-i-krov-Krov-drakonov-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "1984",
+			"tag": "1984_2",
+			"asset": "1984-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Остров проклятых",
+			"tag": "Остров_проклятых",
+			"asset": "Ostrov-proklyatyh-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Остров проклятых",
+			"tag": "Остров_проклятых",
+			"asset": "Ostrov-proklyatyh-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Побег из Шоушенка",
+			"tag": "Побег_из_Шоушенка",
+			"asset": "Pobeg_iz_Shoushenka_COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Черный отряд",
+			"tag": "черный_отряд",
+			"asset": "Chernyi_otriad_COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 13
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 14
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Миргород",
+			"tag": "Миргород",
+			"asset": "MIRGOROD-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 14
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "imya-vetra",
+			"tag": "imya-vetra",
+			"asset": "imya-vetra-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"asset": "Esli_vse_koshki_v_mire_ischeznut-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-02T12:50:27.908Z",
+			"release": "Артас. Восхождение Короля-лича",
+			"tag": "Artas_Voskhozhdenie_Korolya-licha",
+			"asset": "Artas_Voskhozhdenie_Korolya-licha-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
 			"at": "2026-12-01T14:52:58.157Z",
 			"release": "Проект «Аве Мария»",
 			"tag": "Книга",
@@ -3349,8 +3547,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-01T14:52:58.157Z",
-	"total": 473,
+	"updatedAt": "2026-12-02T12:50:27.908Z",
+	"total": 495,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -3360,33 +3558,51 @@
 			"total": 35
 		},
 		{
+			"tag": "1984_2",
+			"release": "1984",
+			"publishedAt": "2026-08-08T18:06:59Z",
+			"total": 20
+		},
+		{
 			"tag": "bratstvo_kolca",
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
 			"total": 20
 		},
 		{
-			"tag": "1984_2",
-			"release": "1984",
-			"publishedAt": "2026-08-08T18:06:59Z",
-			"total": 19
-		},
-		{
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
-			"total": 18
+			"total": 19
 		},
 		{
 			"tag": "Книга",
 			"release": "Проект «Аве Мария»",
 			"publishedAt": "2026-08-04T20:51:56Z",
-			"total": 16
+			"total": 18
 		},
 		{
 			"tag": "Миргород",
 			"release": "Миргород",
 			"publishedAt": "2026-07-07T12:28:03Z",
+			"total": 17
+		},
+		{
+			"tag": "warcraft",
+			"release": "Рождение Орды",
+			"publishedAt": "2026-09-15T14:37:51Z",
+			"total": 16
+		},
+		{
+			"tag": "черный_отряд",
+			"release": "Черный отряд",
+			"publishedAt": "2026-07-23T13:21:12Z",
+			"total": 16
+		},
+		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
 			"total": 16
 		},
 		{
@@ -3394,24 +3610,6 @@
 			"release": "Мастер и Маргарита",
 			"publishedAt": "2026-05-10T14:49:21Z",
 			"total": 16
-		},
-		{
-			"tag": "warcraft",
-			"release": "Рождение Орды",
-			"publishedAt": "2026-09-15T14:37:51Z",
-			"total": 15
-		},
-		{
-			"tag": "черный_отряд",
-			"release": "Черный отряд",
-			"publishedAt": "2026-07-23T13:21:12Z",
-			"total": 15
-		},
-		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 15
 		},
 		{
 			"tag": "dve-kreposti",
@@ -3426,27 +3624,39 @@
 			"total": 15
 		},
 		{
-			"tag": "Prezhde_chem_ih_povesyat",
-			"release": "Прежде чем их повесят",
-			"publishedAt": "2026-05-10T13:35:14Z",
+			"tag": "Остров_проклятых",
+			"release": "Остров проклятых",
+			"publishedAt": "2026-07-27T18:05:59Z",
 			"total": 13
 		},
 		{
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
-			"total": 12
+			"total": 13
 		},
 		{
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
 			"release": "Вечера на хуторе близ Диканьки",
 			"publishedAt": "2026-07-05T18:38:06Z",
-			"total": 12
+			"total": 13
+		},
+		{
+			"tag": "Prezhde_chem_ih_povesyat",
+			"release": "Прежде чем их повесят",
+			"publishedAt": "2026-05-10T13:35:14Z",
+			"total": 13
 		},
 		{
 			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
 			"release": "Настоящие сказки братьев Гримм.",
 			"publishedAt": "2026-05-10T14:54:17Z",
+			"total": 13
+		},
+		{
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
 			"total": 12
 		},
 		{
@@ -3454,12 +3664,6 @@
 			"release": "Хоббит, или Туда и обратно",
 			"publishedAt": "2026-05-10T13:31:42Z",
 			"total": 12
-		},
-		{
-			"tag": "Остров_проклятых",
-			"release": "Остров проклятых",
-			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 11
 		},
 		{
 			"tag": "Korolevskiy_ubiytsa",
@@ -3474,10 +3678,16 @@
 			"total": 11
 		},
 		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"publishedAt": "2026-05-10T14:44:06Z",
 			"total": 11
+		},
+		{
+			"tag": "Пламя-и-кровь-Кровь-драконов",
+			"release": "Пламя и кровь. Кровь драконов",
+			"publishedAt": "2026-08-17T22:02:34Z",
+			"total": 10
 		},
 		{
 			"tag": "Posledniy_dovod_koroley",
@@ -3486,15 +3696,15 @@
 			"total": 10
 		},
 		{
-			"tag": "Esli_vse_koshki_v_mire_ischeznut",
-			"release": "Esli_vse_koshki_v_mire_ischeznut",
-			"publishedAt": "2026-05-10T14:44:06Z",
+			"tag": "Artas_Voskhozhdenie_Korolya-licha",
+			"release": "Артас. Восхождение Короля-лича",
+			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 10
 		},
 		{
-			"tag": "Пламя-и-кровь-Кровь-драконов",
-			"release": "Пламя и кровь. Кровь драконов",
-			"publishedAt": "2026-08-17T22:02:34Z",
+			"tag": "Тени_сгущаются",
+			"release": "Тени сгущаются",
+			"publishedAt": "2026-09-06T14:54:11Z",
 			"total": 9
 		},
 		{
@@ -3504,21 +3714,9 @@
 			"total": 9
 		},
 		{
-			"tag": "Artas_Voskhozhdenie_Korolya-licha",
-			"release": "Артас. Восхождение Короля-лича",
-			"publishedAt": "2026-05-10T13:37:59Z",
-			"total": 9
-		},
-		{
 			"tag": "Uktytie-2",
 			"release": "Укрытие-Смена",
 			"publishedAt": "2026-10-22T19:20:14Z",
-			"total": 8
-		},
-		{
-			"tag": "Тени_сгущаются",
-			"release": "Тени сгущаются",
-			"publishedAt": "2026-09-06T14:54:11Z",
 			"total": 8
 		},
 		{
@@ -3532,6 +3730,18 @@
 			"release": "Amerikanskie_bogi",
 			"publishedAt": "2026-05-10T14:42:59Z",
 			"total": 8
+		},
+		{
+			"tag": "Molchanie_yagnyat",
+			"release": "Молчание ягнят",
+			"publishedAt": "2026-10-01T20:17:08Z",
+			"total": 7
+		},
+		{
+			"tag": "Дракула",
+			"release": "ДРАКУЛА",
+			"publishedAt": "2026-07-02T16:22:13Z",
+			"total": 7
 		},
 		{
 			"tag": "METRO_2033",
@@ -3552,15 +3762,9 @@
 			"total": 7
 		},
 		{
-			"tag": "Molchanie_yagnyat",
-			"release": "Молчание ягнят",
-			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 6
-		},
-		{
-			"tag": "Дракула",
-			"release": "ДРАКУЛА",
-			"publishedAt": "2026-07-02T16:22:13Z",
+			"tag": "Последний_страж",
+			"release": "Последний страж",
+			"publishedAt": "2026-09-26T15:47:23Z",
 			"total": 6
 		},
 		{
@@ -3582,16 +3786,10 @@
 			"total": 6
 		},
 		{
-			"tag": "Последний_страж",
-			"release": "Последний страж",
-			"publishedAt": "2026-09-26T15:47:23Z",
-			"total": 5
-		},
-		{
 			"tag": "Prestij",
 			"release": "Престиж",
 			"publishedAt": "2026-09-11T22:26:58Z",
-			"total": 4
+			"total": 5
 		},
 		{
 			"tag": "Tsvet_volshebstva",
