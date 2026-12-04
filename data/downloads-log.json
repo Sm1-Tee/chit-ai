@@ -1,6 +1,96 @@
 {
 	"events": [
 		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Последний страж",
+			"tag": "Последний_страж",
+			"asset": "Posledniy-Strazh-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Черный отряд",
+			"tag": "черный_отряд",
+			"asset": "Chernyi_otriad_BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Братство кольца",
+			"tag": "bratstvo_kolca",
+			"asset": "bratstvo_kolca_color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Страхи мудреца. Том 2",
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"asset": "Strakhi_mudretsa_Tom_2-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Страхи мудреца. Том 1",
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"asset": "Strakhi_mudretsa_Tom_1-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Страхи мудреца. Том 1",
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"asset": "Strakhi_mudretsa_Tom_1-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "Мастер и Маргарита",
+			"tag": "Master_i_Margarita",
+			"asset": "Master_i_Margarita-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-04T17:41:25.426Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 6
+		},
+		{
 			"at": "2026-12-04T08:51:02.788Z",
 			"release": "Побег из Шоушенка",
 			"tag": "Побег_из_Шоушенка",
@@ -3853,8 +3943,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-04T08:51:02.788Z",
-	"total": 532,
+	"updatedAt": "2026-12-04T17:41:25.426Z",
+	"total": 542,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -3867,7 +3957,7 @@
 			"tag": "bratstvo_kolca",
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
-			"total": 21
+			"total": 22
 		},
 		{
 			"tag": "1984_2",
@@ -3891,7 +3981,19 @@
 			"tag": "черный_отряд",
 			"release": "Черный отряд",
 			"publishedAt": "2026-07-23T13:21:12Z",
-			"total": 17
+			"total": 18
+		},
+		{
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"release": "Страхи мудреца. Том 2",
+			"publishedAt": "2026-05-20T15:34:19Z",
+			"total": 18
+		},
+		{
+			"tag": "Master_i_Margarita",
+			"release": "Мастер и Маргарита",
+			"publishedAt": "2026-05-10T14:49:21Z",
+			"total": 18
 		},
 		{
 			"tag": "Трудно_быть_богом",
@@ -3912,18 +4014,6 @@
 			"total": 17
 		},
 		{
-			"tag": "Strakhi_mudretsa_Tom_2",
-			"release": "Страхи мудреца. Том 2",
-			"publishedAt": "2026-05-20T15:34:19Z",
-			"total": 17
-		},
-		{
-			"tag": "Master_i_Margarita",
-			"release": "Мастер и Маргарита",
-			"publishedAt": "2026-05-10T14:49:21Z",
-			"total": 17
-		},
-		{
 			"tag": "warcraft",
 			"release": "Рождение Орды",
 			"publishedAt": "2026-09-15T14:37:51Z",
@@ -3933,6 +4023,12 @@
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
+			"total": 14
+		},
+		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
 			"total": 14
 		},
 		{
@@ -3960,9 +4056,9 @@
 			"total": 13
 		},
 		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
+			"tag": "Uchenik_ubiytsy",
+			"release": "Ученик убийцы ",
+			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 13
 		},
 		{
@@ -3978,9 +4074,9 @@
 			"total": 12
 		},
 		{
-			"tag": "Uchenik_ubiytsy",
-			"release": "Ученик убийцы ",
-			"publishedAt": "2026-05-10T14:57:15Z",
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"release": "Страхи мудреца. Том 1",
+			"publishedAt": "2026-05-10T13:40:37Z",
 			"total": 12
 		},
 		{
@@ -4008,12 +4104,6 @@
 			"total": 10
 		},
 		{
-			"tag": "Strakhi_mudretsa_Tom_1",
-			"release": "Страхи мудреца. Том 1",
-			"publishedAt": "2026-05-10T13:40:37Z",
-			"total": 10
-		},
-		{
 			"tag": "Uktytie-2",
 			"release": "Укрытие-Смена",
 			"publishedAt": "2026-10-22T19:20:14Z",
@@ -4023,6 +4113,12 @@
 			"tag": "Тени_сгущаются",
 			"release": "Тени сгущаются",
 			"publishedAt": "2026-09-06T14:54:11Z",
+			"total": 9
+		},
+		{
+			"tag": "METRO_2033",
+			"release": "METRO_2033",
+			"publishedAt": "2026-05-10T14:38:34Z",
 			"total": 9
 		},
 		{
@@ -4044,12 +4140,6 @@
 			"total": 9
 		},
 		{
-			"tag": "METRO_2033",
-			"release": "METRO_2033",
-			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 8
-		},
-		{
 			"tag": "Krov_i_zhelezo",
 			"release": "Кровь и железо",
 			"publishedAt": "2026-05-10T13:33:54Z",
@@ -4059,6 +4149,12 @@
 			"tag": "Molchanie_yagnyat",
 			"release": "Молчание ягнят",
 			"publishedAt": "2026-10-01T20:17:08Z",
+			"total": 7
+		},
+		{
+			"tag": "Последний_страж",
+			"release": "Последний страж",
+			"publishedAt": "2026-09-26T15:47:23Z",
 			"total": 7
 		},
 		{
@@ -4078,12 +4174,6 @@
 			"release": "Мор, ученик Смерти",
 			"publishedAt": "2026-05-10T14:45:04Z",
 			"total": 7
-		},
-		{
-			"tag": "Последний_страж",
-			"release": "Последний страж",
-			"publishedAt": "2026-09-26T15:47:23Z",
-			"total": 6
 		},
 		{
 			"tag": "1984",
