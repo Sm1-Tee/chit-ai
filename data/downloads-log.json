@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-04T08:51:02.788Z",
+			"release": "Побег из Шоушенка",
+			"tag": "Побег_из_Шоушенка",
+			"asset": "Pobeg_iz_Shoushenka_COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-04T08:51:02.788Z",
+			"release": "Две крепости",
+			"tag": "dve-kreposti",
+			"asset": "dve-kreposti-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-04T08:51:02.788Z",
+			"release": "Ukrytie",
+			"tag": "Ukrytie",
+			"asset": "Ukrytie-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 27
+		},
+		{
 			"at": "2026-12-03T15:34:40.076Z",
 			"release": "Ukrytie",
 			"tag": "Ukrytie",
@@ -3826,15 +3853,15 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-03T15:34:40.076Z",
-	"total": 529,
+	"updatedAt": "2026-12-04T08:51:02.788Z",
+	"total": 532,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
 			"tag": "Ukrytie",
 			"release": "Ukrytie",
 			"publishedAt": "2026-05-10T14:56:12Z",
-			"total": 37
+			"total": 38
 		},
 		{
 			"tag": "bratstvo_kolca",
@@ -3879,6 +3906,12 @@
 			"total": 17
 		},
 		{
+			"tag": "dve-kreposti",
+			"release": "Две крепости",
+			"publishedAt": "2026-06-18T00:17:50Z",
+			"total": 17
+		},
+		{
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
@@ -3897,10 +3930,10 @@
 			"total": 16
 		},
 		{
-			"tag": "dve-kreposti",
-			"release": "Две крепости",
-			"publishedAt": "2026-06-18T00:17:50Z",
-			"total": 16
+			"tag": "Побег_из_Шоушенка",
+			"release": "Побег из Шоушенка",
+			"publishedAt": "2026-07-25T16:49:08Z",
+			"total": 14
 		},
 		{
 			"tag": "Prezhde_chem_ih_povesyat",
@@ -3924,12 +3957,6 @@
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 13
-		},
-		{
-			"tag": "Побег_из_Шоушенка",
-			"release": "Побег из Шоушенка",
-			"publishedAt": "2026-07-25T16:49:08Z",
 			"total": 13
 		},
 		{
