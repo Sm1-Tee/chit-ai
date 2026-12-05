@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-05T00:35:07.548Z",
+			"release": "Укрытие-Смена",
+			"tag": "Uktytie-2",
+			"asset": "ukrytie-2-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-12-05T00:35:07.548Z",
+			"release": "Страхи мудреца. Том 1",
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"asset": "Strakhi_mudretsa_Tom_1-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
 			"at": "2026-12-04T17:41:25.426Z",
 			"release": "Последний страж",
 			"tag": "Последний_страж",
@@ -3943,8 +3961,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-04T17:41:25.426Z",
-	"total": 542,
+	"updatedAt": "2026-12-05T00:35:07.548Z",
+	"total": 544,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4062,6 +4080,12 @@
 			"total": 13
 		},
 		{
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"release": "Страхи мудреца. Том 1",
+			"publishedAt": "2026-05-10T13:40:37Z",
+			"total": 13
+		},
+		{
 			"tag": "Khobbit_ili_Tuda_i_obratno",
 			"release": "Хоббит, или Туда и обратно",
 			"publishedAt": "2026-05-10T13:31:42Z",
@@ -4071,12 +4095,6 @@
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
-			"total": 12
-		},
-		{
-			"tag": "Strakhi_mudretsa_Tom_1",
-			"release": "Страхи мудреца. Том 1",
-			"publishedAt": "2026-05-10T13:40:37Z",
 			"total": 12
 		},
 		{
@@ -4098,16 +4116,16 @@
 			"total": 11
 		},
 		{
+			"tag": "Uktytie-2",
+			"release": "Укрытие-Смена",
+			"publishedAt": "2026-10-22T19:20:14Z",
+			"total": 10
+		},
+		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
 			"release": "Пламя и кровь. Кровь драконов",
 			"publishedAt": "2026-08-17T22:02:34Z",
 			"total": 10
-		},
-		{
-			"tag": "Uktytie-2",
-			"release": "Укрытие-Смена",
-			"publishedAt": "2026-10-22T19:20:14Z",
-			"total": 9
 		},
 		{
 			"tag": "Тени_сгущаются",
