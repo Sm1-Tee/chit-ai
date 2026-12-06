@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-06T22:26:01.441Z",
+			"release": "1984",
+			"tag": "1984_2",
+			"asset": "1984-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 17
+		},
+		{
+			"at": "2026-12-06T22:26:01.441Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 4
+		},
+		{
+			"at": "2026-12-06T22:26:01.441Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
 			"at": "2026-12-06T15:09:03.369Z",
 			"release": "Ukrytie",
 			"tag": "Ukrytie",
@@ -3997,8 +4024,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-06T15:09:03.369Z",
-	"total": 548,
+	"updatedAt": "2026-12-06T22:26:01.441Z",
+	"total": 551,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4017,7 +4044,7 @@
 			"tag": "1984_2",
 			"release": "1984",
 			"publishedAt": "2026-08-08T18:06:59Z",
-			"total": 20
+			"total": 21
 		},
 		{
 			"tag": "imya-vetra",
@@ -4164,21 +4191,21 @@
 			"total": 10
 		},
 		{
-			"tag": "Тени_сгущаются",
-			"release": "Тени сгущаются",
-			"publishedAt": "2026-09-06T14:54:11Z",
-			"total": 9
-		},
-		{
 			"tag": "METRO_2033",
 			"release": "METRO_2033",
 			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 9
+			"total": 10
 		},
 		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 10
+		},
+		{
+			"tag": "Тени_сгущаются",
+			"release": "Тени сгущаются",
+			"publishedAt": "2026-09-06T14:54:11Z",
 			"total": 9
 		},
 		{
