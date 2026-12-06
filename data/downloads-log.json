@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-06T15:09:03.369Z",
+			"release": "Ukrytie",
+			"tag": "Ukrytie",
+			"asset": "Ukrytie-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 28
+		},
+		{
+			"at": "2026-12-06T15:09:03.369Z",
+			"release": "Хоббит, или Туда и обратно",
+			"tag": "Khobbit_ili_Tuda_i_obratno",
+			"asset": "Khobbit_ili_Tuda_i_obratno-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-05T08:44:26.799Z",
 			"release": "Престиж",
 			"tag": "Prestij",
@@ -3979,15 +3997,15 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-06T05:37:40.196Z",
-	"total": 546,
+	"updatedAt": "2026-12-06T15:09:03.369Z",
+	"total": 548,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
 			"tag": "Ukrytie",
 			"release": "Ukrytie",
 			"publishedAt": "2026-05-10T14:56:12Z",
-			"total": 38
+			"total": 39
 		},
 		{
 			"tag": "bratstvo_kolca",
@@ -4086,6 +4104,12 @@
 			"total": 14
 		},
 		{
+			"tag": "Khobbit_ili_Tuda_i_obratno",
+			"release": "Хоббит, или Туда и обратно",
+			"publishedAt": "2026-05-10T13:31:42Z",
+			"total": 14
+		},
+		{
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
@@ -4101,12 +4125,6 @@
 			"tag": "Strakhi_mudretsa_Tom_1",
 			"release": "Страхи мудреца. Том 1",
 			"publishedAt": "2026-05-10T13:40:37Z",
-			"total": 13
-		},
-		{
-			"tag": "Khobbit_ili_Tuda_i_obratno",
-			"release": "Хоббит, или Туда и обратно",
-			"publishedAt": "2026-05-10T13:31:42Z",
 			"total": 13
 		},
 		{
