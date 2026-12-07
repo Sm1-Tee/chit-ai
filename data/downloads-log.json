@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-07T03:42:09.990Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 4
+		},
+		{
+			"at": "2026-12-07T03:42:09.990Z",
+			"release": "Кровь и железо",
+			"tag": "Krov_i_zhelezo",
+			"asset": "Krov_i_zhelezo-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-07T03:42:09.990Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 4
+		},
+		{
 			"at": "2026-12-06T22:26:01.441Z",
 			"release": "1984",
 			"tag": "1984_2",
@@ -4024,8 +4051,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-06T22:26:01.441Z",
-	"total": 551,
+	"updatedAt": "2026-12-07T03:42:09.990Z",
+	"total": 554,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4053,16 +4080,16 @@
 			"total": 20
 		},
 		{
+			"tag": "Книга",
+			"release": "Проект «Аве Мария»",
+			"publishedAt": "2026-08-04T20:51:56Z",
+			"total": 19
+		},
+		{
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
 			"total": 19
-		},
-		{
-			"tag": "Книга",
-			"release": "Проект «Аве Мария»",
-			"publishedAt": "2026-08-04T20:51:56Z",
-			"total": 18
 		},
 		{
 			"tag": "черный_отряд",
@@ -4173,6 +4200,12 @@
 			"total": 11
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 11
+		},
+		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
 			"release": "Артас. Восхождение Короля-лича",
 			"publishedAt": "2026-05-10T13:37:59Z",
@@ -4197,15 +4230,15 @@
 			"total": 10
 		},
 		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
-			"total": 10
-		},
-		{
 			"tag": "Тени_сгущаются",
 			"release": "Тени сгущаются",
 			"publishedAt": "2026-09-06T14:54:11Z",
+			"total": 9
+		},
+		{
+			"tag": "Krov_i_zhelezo",
+			"release": "Кровь и железо",
+			"publishedAt": "2026-05-10T13:33:54Z",
 			"total": 9
 		},
 		{
@@ -4219,12 +4252,6 @@
 			"release": "Amerikanskie_bogi",
 			"publishedAt": "2026-05-10T14:42:59Z",
 			"total": 9
-		},
-		{
-			"tag": "Krov_i_zhelezo",
-			"release": "Кровь и железо",
-			"publishedAt": "2026-05-10T13:33:54Z",
-			"total": 8
 		},
 		{
 			"tag": "Molchanie_yagnyat",
