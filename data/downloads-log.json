@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-07T14:37:31.538Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-07T14:37:31.538Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
 			"at": "2026-12-07T03:42:09.990Z",
 			"release": "Проект «Аве Мария»",
 			"tag": "Книга",
@@ -4051,8 +4069,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-07T03:42:09.990Z",
-	"total": 554,
+	"updatedAt": "2026-12-07T14:37:31.538Z",
+	"total": 556,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4128,6 +4146,12 @@
 			"total": 16
 		},
 		{
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
+			"total": 15
+		},
+		{
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
@@ -4140,15 +4164,15 @@
 			"total": 14
 		},
 		{
-			"tag": "Prezhde_chem_ih_povesyat",
-			"release": "Прежде чем их повесят",
-			"publishedAt": "2026-05-10T13:35:14Z",
+			"tag": "Uchenik_ubiytsy",
+			"release": "Ученик убийцы ",
+			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 14
 		},
 		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
+			"tag": "Prezhde_chem_ih_povesyat",
+			"release": "Прежде чем их повесят",
+			"publishedAt": "2026-05-10T13:35:14Z",
 			"total": 14
 		},
 		{
@@ -4167,12 +4191,6 @@
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 13
-		},
-		{
-			"tag": "Uchenik_ubiytsy",
-			"release": "Ученик убийцы ",
-			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 13
 		},
 		{
