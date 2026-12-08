@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-08T03:57:51.875Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-08T03:57:51.875Z",
+			"release": "imya-vetra",
+			"tag": "imya-vetra",
+			"asset": "imya-vetra-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-07T14:37:31.538Z",
 			"release": "Ученик убийцы ",
 			"tag": "Uchenik_ubiytsy",
@@ -4069,8 +4087,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-07T14:37:31.538Z",
-	"total": 556,
+	"updatedAt": "2026-12-08T03:57:51.875Z",
+	"total": 558,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4095,7 +4113,7 @@
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
-			"total": 20
+			"total": 21
 		},
 		{
 			"tag": "Книга",
@@ -4116,16 +4134,16 @@
 			"total": 18
 		},
 		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
+			"total": 18
+		},
+		{
 			"tag": "Master_i_Margarita",
 			"release": "Мастер и Маргарита",
 			"publishedAt": "2026-05-10T14:49:21Z",
 			"total": 18
-		},
-		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 17
 		},
 		{
 			"tag": "Миргород",
