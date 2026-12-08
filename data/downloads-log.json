@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-08T15:16:06.619Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-08T15:16:06.619Z",
+			"release": "Прежде чем их повесят",
+			"tag": "Prezhde_chem_ih_povesyat",
+			"asset": "Prezhde_chem_ih_povesyat-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-12-08T15:16:06.619Z",
+			"release": "Черный человек ",
+			"tag": "Chernyy_chelovek",
+			"asset": "Chernyy_chelovek-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-08T03:57:51.875Z",
 			"release": "Трудно быть богом",
 			"tag": "Трудно_быть_богом",
@@ -4087,8 +4114,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-08T03:57:51.875Z",
-	"total": 558,
+	"updatedAt": "2026-12-08T15:16:06.619Z",
+	"total": 561,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4122,6 +4149,12 @@
 			"total": 19
 		},
 		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
+			"total": 19
+		},
+		{
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
@@ -4131,12 +4164,6 @@
 			"tag": "черный_отряд",
 			"release": "Черный отряд",
 			"publishedAt": "2026-07-23T13:21:12Z",
-			"total": 18
-		},
-		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
 			"total": 18
 		},
 		{
@@ -4164,6 +4191,12 @@
 			"total": 16
 		},
 		{
+			"tag": "Prezhde_chem_ih_povesyat",
+			"release": "Прежде чем их повесят",
+			"publishedAt": "2026-05-10T13:35:14Z",
+			"total": 15
+		},
+		{
 			"tag": "Piknik_na_obochine",
 			"release": "Пикник на обочине",
 			"publishedAt": "2026-05-10T14:46:02Z",
@@ -4185,12 +4218,6 @@
 			"tag": "Uchenik_ubiytsy",
 			"release": "Ученик убийцы ",
 			"publishedAt": "2026-05-10T14:57:15Z",
-			"total": 14
-		},
-		{
-			"tag": "Prezhde_chem_ih_povesyat",
-			"release": "Прежде чем их повесят",
-			"publishedAt": "2026-05-10T13:35:14Z",
 			"total": 14
 		},
 		{
@@ -4266,6 +4293,12 @@
 			"total": 10
 		},
 		{
+			"tag": "Chernyy_chelovek",
+			"release": "Черный человек ",
+			"publishedAt": "2026-05-10T14:47:55Z",
+			"total": 10
+		},
+		{
 			"tag": "Тени_сгущаются",
 			"release": "Тени сгущаются",
 			"publishedAt": "2026-09-06T14:54:11Z",
@@ -4275,12 +4308,6 @@
 			"tag": "Krov_i_zhelezo",
 			"release": "Кровь и железо",
 			"publishedAt": "2026-05-10T13:33:54Z",
-			"total": 9
-		},
-		{
-			"tag": "Chernyy_chelovek",
-			"release": "Черный человек ",
-			"publishedAt": "2026-05-10T14:47:55Z",
 			"total": 9
 		},
 		{
