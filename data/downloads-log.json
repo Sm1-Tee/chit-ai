@@ -1,6 +1,123 @@
 {
 	"events": [
 		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Молчание ягнят",
+			"tag": "Molchanie_yagnyat",
+			"asset": "Molchanie-yagnyat-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "1984",
+			"tag": "1984_2",
+			"asset": "1984-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 18
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Побег из Шоушенка",
+			"tag": "Побег_из_Шоушенка",
+			"asset": "Pobeg_iz_Shoushenka_COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 17
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Миргород",
+			"tag": "Миргород",
+			"asset": "MIRGOROD-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 12
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Странная история доктора Джекила и мистера Хайда ",
+			"tag": "Strannaya_istoriya_doktora_Dzhekila_i_mistera_Khayda",
+			"asset": "Strannaya_istoriya_doktora_Dzhekila_i_mistera_Khayda-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 13
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Мор, ученик Смерти",
+			"tag": "Mor_uchenik_Smerti",
+			"asset": "Mor_uchenik_Smerti-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Мор, ученик Смерти",
+			"tag": "Mor_uchenik_Smerti",
+			"asset": "Mor_uchenik_Smerti-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Мастер и Маргарита",
+			"tag": "Master_i_Margarita",
+			"asset": "Master_i_Margarita-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 13
+		},
+		{
+			"at": "2026-12-09T01:22:57.653Z",
+			"release": "Франкенштейн, или Современный Прометей",
+			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
+			"asset": "Frankenshteyn_ili_Sovremennyy_Prometey-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 4
+		},
+		{
 			"at": "2026-12-08T15:16:06.619Z",
 			"release": "Трудно быть богом",
 			"tag": "Трудно_быть_богом",
@@ -4114,8 +4231,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-08T15:16:06.619Z",
-	"total": 561,
+	"updatedAt": "2026-12-09T01:22:57.653Z",
+	"total": 574,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4125,16 +4242,16 @@
 			"total": 39
 		},
 		{
+			"tag": "1984_2",
+			"release": "1984",
+			"publishedAt": "2026-08-08T18:06:59Z",
+			"total": 22
+		},
+		{
 			"tag": "bratstvo_kolca",
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
 			"total": 22
-		},
-		{
-			"tag": "1984_2",
-			"release": "1984",
-			"publishedAt": "2026-08-08T18:06:59Z",
-			"total": 21
 		},
 		{
 			"tag": "imya-vetra",
@@ -4143,15 +4260,15 @@
 			"total": 21
 		},
 		{
-			"tag": "Книга",
-			"release": "Проект «Аве Мария»",
-			"publishedAt": "2026-08-04T20:51:56Z",
-			"total": 19
-		},
-		{
 			"tag": "Трудно_быть_богом",
 			"release": "Трудно быть богом",
 			"publishedAt": "2026-07-14T14:20:43Z",
+			"total": 20
+		},
+		{
+			"tag": "Книга",
+			"release": "Проект «Аве Мария»",
+			"publishedAt": "2026-08-04T20:51:56Z",
 			"total": 19
 		},
 		{
@@ -4161,22 +4278,22 @@
 			"total": 19
 		},
 		{
+			"tag": "Master_i_Margarita",
+			"release": "Мастер и Маргарита",
+			"publishedAt": "2026-05-10T14:49:21Z",
+			"total": 19
+		},
+		{
 			"tag": "черный_отряд",
 			"release": "Черный отряд",
 			"publishedAt": "2026-07-23T13:21:12Z",
 			"total": 18
 		},
 		{
-			"tag": "Master_i_Margarita",
-			"release": "Мастер и Маргарита",
-			"publishedAt": "2026-05-10T14:49:21Z",
-			"total": 18
-		},
-		{
 			"tag": "Миргород",
 			"release": "Миргород",
 			"publishedAt": "2026-07-07T12:28:03Z",
-			"total": 17
+			"total": 18
 		},
 		{
 			"tag": "dve-kreposti",
@@ -4191,39 +4308,39 @@
 			"total": 16
 		},
 		{
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
+			"total": 16
+		},
+		{
+			"tag": "Побег_из_Шоушенка",
+			"release": "Побег из Шоушенка",
+			"publishedAt": "2026-07-25T16:49:08Z",
+			"total": 15
+		},
+		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 15
+		},
+		{
 			"tag": "Prezhde_chem_ih_povesyat",
 			"release": "Прежде чем их повесят",
 			"publishedAt": "2026-05-10T13:35:14Z",
 			"total": 15
 		},
 		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 15
-		},
-		{
-			"tag": "Побег_из_Шоушенка",
-			"release": "Побег из Шоушенка",
-			"publishedAt": "2026-07-25T16:49:08Z",
-			"total": 14
-		},
-		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
-			"total": 14
 		},
 		{
 			"tag": "Uchenik_ubiytsy",
 			"release": "Ученик убийцы ",
 			"publishedAt": "2026-05-10T14:57:15Z",
-			"total": 14
-		},
-		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 14
 		},
 		{
@@ -4305,6 +4422,12 @@
 			"total": 9
 		},
 		{
+			"tag": "Mor_uchenik_Smerti",
+			"release": "Мор, ученик Смерти",
+			"publishedAt": "2026-05-10T14:45:04Z",
+			"total": 9
+		},
+		{
 			"tag": "Krov_i_zhelezo",
 			"release": "Кровь и железо",
 			"publishedAt": "2026-05-10T13:33:54Z",
@@ -4320,7 +4443,7 @@
 			"tag": "Molchanie_yagnyat",
 			"release": "Молчание ягнят",
 			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 7
+			"total": 8
 		},
 		{
 			"tag": "Последний_страж",
@@ -4341,12 +4464,6 @@
 			"total": 7
 		},
 		{
-			"tag": "Mor_uchenik_Smerti",
-			"release": "Мор, ученик Смерти",
-			"publishedAt": "2026-05-10T14:45:04Z",
-			"total": 7
-		},
-		{
 			"tag": "Prestij",
 			"release": "Престиж",
 			"publishedAt": "2026-09-11T22:26:58Z",
@@ -4359,15 +4476,15 @@
 			"total": 6
 		},
 		{
-			"tag": "Tsvet_volshebstva",
-			"release": "Цвет волшебства",
-			"publishedAt": "2026-05-10T14:51:24Z",
-			"total": 5
-		},
-		{
 			"tag": "Strannaya_istoriya_doktora_Dzhekila_i_mistera_Khayda",
 			"release": "Странная история доктора Джекила и мистера Хайда ",
 			"publishedAt": "2026-05-10T14:52:34Z",
+			"total": 6
+		},
+		{
+			"tag": "Tsvet_volshebstva",
+			"release": "Цвет волшебства",
+			"publishedAt": "2026-05-10T14:51:24Z",
 			"total": 5
 		},
 		{
@@ -4380,7 +4497,7 @@
 			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
 			"release": "Франкенштейн, или Современный Прометей",
 			"publishedAt": "2026-05-10T14:55:16Z",
-			"total": 3
+			"total": 4
 		}
 	]
 }
