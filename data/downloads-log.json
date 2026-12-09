@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-09T13:12:09.243Z",
+			"release": "Укрытие-Смена",
+			"tag": "Uktytie-2",
+			"asset": "ukrytie-2-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-09T01:22:57.653Z",
 			"release": "Молчание ягнят",
 			"tag": "Molchanie_yagnyat",
@@ -4231,8 +4240,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-09T01:22:57.653Z",
-	"total": 574,
+	"updatedAt": "2026-12-09T13:12:09.243Z",
+	"total": 575,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4374,6 +4383,12 @@
 			"total": 12
 		},
 		{
+			"tag": "Uktytie-2",
+			"release": "Укрытие-Смена",
+			"publishedAt": "2026-10-22T19:20:14Z",
+			"total": 11
+		},
+		{
 			"tag": "Posledniy_dovod_koroley",
 			"release": "Последний довод королей",
 			"publishedAt": "2026-05-10T13:36:38Z",
@@ -4390,12 +4405,6 @@
 			"release": "Артас. Восхождение Короля-лича",
 			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 11
-		},
-		{
-			"tag": "Uktytie-2",
-			"release": "Укрытие-Смена",
-			"publishedAt": "2026-10-22T19:20:14Z",
-			"total": 10
 		},
 		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
