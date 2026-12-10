@@ -1,6 +1,51 @@
 {
 	"events": [
 		{
+			"at": "2026-12-10T19:58:55.587Z",
+			"release": "Молчание ягнят",
+			"tag": "Molchanie_yagnyat",
+			"asset": "Molchanie-yagnyat-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-10T19:58:55.587Z",
+			"release": "Две крепости",
+			"tag": "dve-kreposti",
+			"asset": "dve-kreposti-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-10T19:58:55.587Z",
+			"release": "Мор, ученик Смерти",
+			"tag": "Mor_uchenik_Smerti",
+			"asset": "Mor_uchenik_Smerti-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-10T19:58:55.587Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-10T19:58:55.587Z",
+			"release": "Amerikanskie_bogi",
+			"tag": "Amerikanskie_bogi",
+			"asset": "Amerikanskie_bogi-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-10T04:23:16.519Z",
 			"release": "Престиж",
 			"tag": "Prestij",
@@ -4276,8 +4321,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-10T04:23:16.519Z",
-	"total": 581,
+	"updatedAt": "2026-12-10T19:58:55.587Z",
+	"total": 586,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4344,7 +4389,7 @@
 			"tag": "dve-kreposti",
 			"release": "Две крепости",
 			"publishedAt": "2026-06-18T00:17:50Z",
-			"total": 17
+			"total": 18
 		},
 		{
 			"tag": "warcraft",
@@ -4413,6 +4458,12 @@
 			"total": 12
 		},
 		{
+			"tag": "METRO_2033",
+			"release": "METRO_2033",
+			"publishedAt": "2026-05-10T14:38:34Z",
+			"total": 12
+		},
+		{
 			"tag": "Esli_vse_koshki_v_mire_ischeznut",
 			"release": "Esli_vse_koshki_v_mire_ischeznut",
 			"publishedAt": "2026-05-10T14:44:06Z",
@@ -4428,12 +4479,6 @@
 			"tag": "Posledniy_dovod_koroley",
 			"release": "Последний довод королей",
 			"publishedAt": "2026-05-10T13:36:38Z",
-			"total": 11
-		},
-		{
-			"tag": "METRO_2033",
-			"release": "METRO_2033",
-			"publishedAt": "2026-05-10T14:38:34Z",
 			"total": 11
 		},
 		{
@@ -4455,10 +4500,28 @@
 			"total": 10
 		},
 		{
+			"tag": "Mor_uchenik_Smerti",
+			"release": "Мор, ученик Смерти",
+			"publishedAt": "2026-05-10T14:45:04Z",
+			"total": 10
+		},
+		{
 			"tag": "Chernyy_chelovek",
 			"release": "Черный человек ",
 			"publishedAt": "2026-05-10T14:47:55Z",
 			"total": 10
+		},
+		{
+			"tag": "Amerikanskie_bogi",
+			"release": "Amerikanskie_bogi",
+			"publishedAt": "2026-05-10T14:42:59Z",
+			"total": 10
+		},
+		{
+			"tag": "Molchanie_yagnyat",
+			"release": "Молчание ягнят",
+			"publishedAt": "2026-10-01T20:17:08Z",
+			"total": 9
 		},
 		{
 			"tag": "Prestij",
@@ -4473,28 +4536,10 @@
 			"total": 9
 		},
 		{
-			"tag": "Mor_uchenik_Smerti",
-			"release": "Мор, ученик Смерти",
-			"publishedAt": "2026-05-10T14:45:04Z",
-			"total": 9
-		},
-		{
 			"tag": "Krov_i_zhelezo",
 			"release": "Кровь и железо",
 			"publishedAt": "2026-05-10T13:33:54Z",
 			"total": 9
-		},
-		{
-			"tag": "Amerikanskie_bogi",
-			"release": "Amerikanskie_bogi",
-			"publishedAt": "2026-05-10T14:42:59Z",
-			"total": 9
-		},
-		{
-			"tag": "Molchanie_yagnyat",
-			"release": "Молчание ягнят",
-			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 8
 		},
 		{
 			"tag": "Последний_страж",
