@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-12T19:13:53.198Z",
+			"release": "Братство кольца",
+			"tag": "bratstvo_kolca",
+			"asset": "bratstvo_kolca_color.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 18
+		},
+		{
+			"at": "2026-12-12T19:13:53.198Z",
+			"release": "Страхи мудреца. Том 1",
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"asset": "Strakhi_mudretsa_Tom_1-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
+			"at": "2026-12-12T19:13:53.198Z",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"asset": "Esli_vse_koshki_v_mire_ischeznut-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 7
+		},
+		{
 			"at": "2026-12-12T03:35:09.279Z",
 			"release": "Страхи мудреца. Том 2",
 			"tag": "Strakhi_mudretsa_Tom_2",
@@ -4348,8 +4375,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-12T03:35:09.279Z",
-	"total": 589,
+	"updatedAt": "2026-12-12T19:13:53.198Z",
+	"total": 593,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4359,15 +4386,15 @@
 			"total": 39
 		},
 		{
-			"tag": "1984_2",
-			"release": "1984",
-			"publishedAt": "2026-08-08T18:06:59Z",
-			"total": 22
-		},
-		{
 			"tag": "bratstvo_kolca",
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
+			"total": 24
+		},
+		{
+			"tag": "1984_2",
+			"release": "1984",
+			"publishedAt": "2026-08-08T18:06:59Z",
 			"total": 22
 		},
 		{
@@ -4449,6 +4476,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Strakhi_mudretsa_Tom_1",
+			"release": "Страхи мудреца. Том 1",
+			"publishedAt": "2026-05-10T13:40:37Z",
+			"total": 15
+		},
+		{
 			"tag": "Prezhde_chem_ih_povesyat",
 			"release": "Прежде чем их повесят",
 			"publishedAt": "2026-05-10T13:35:14Z",
@@ -4459,12 +4492,6 @@
 			"release": "Настоящие сказки братьев Гримм.",
 			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 15
-		},
-		{
-			"tag": "Strakhi_mudretsa_Tom_1",
-			"release": "Страхи мудреца. Том 1",
-			"publishedAt": "2026-05-10T13:40:37Z",
-			"total": 14
 		},
 		{
 			"tag": "Khobbit_ili_Tuda_i_obratno",
@@ -4479,6 +4506,12 @@
 			"total": 13
 		},
 		{
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"publishedAt": "2026-05-10T14:44:06Z",
+			"total": 13
+		},
+		{
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
@@ -4488,12 +4521,6 @@
 			"tag": "METRO_2033",
 			"release": "METRO_2033",
 			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 12
-		},
-		{
-			"tag": "Esli_vse_koshki_v_mire_ischeznut",
-			"release": "Esli_vse_koshki_v_mire_ischeznut",
-			"publishedAt": "2026-05-10T14:44:06Z",
 			"total": 12
 		},
 		{
