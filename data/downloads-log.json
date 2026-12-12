@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-12T03:35:09.279Z",
+			"release": "Страхи мудреца. Том 2",
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"asset": "Strakhi_mudretsa_Tom_2-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-12T03:35:09.279Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-11T10:03:46.717Z",
 			"release": "Страхи мудреца. Том 1",
 			"tag": "Strakhi_mudretsa_Tom_1",
@@ -4330,8 +4348,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-11T10:03:46.717Z",
-	"total": 587,
+	"updatedAt": "2026-12-12T03:35:09.279Z",
+	"total": 589,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4353,6 +4371,12 @@
 			"total": 22
 		},
 		{
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"release": "Страхи мудреца. Том 2",
+			"publishedAt": "2026-05-20T15:34:19Z",
+			"total": 21
+		},
+		{
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
@@ -4362,12 +4386,6 @@
 			"tag": "Трудно_быть_богом",
 			"release": "Трудно быть богом",
 			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 20
-		},
-		{
-			"tag": "Strakhi_mudretsa_Tom_2",
-			"release": "Страхи мудреца. Том 2",
-			"publishedAt": "2026-05-20T15:34:19Z",
 			"total": 20
 		},
 		{
@@ -4425,6 +4443,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Uchenik_ubiytsy",
+			"release": "Ученик убийцы ",
+			"publishedAt": "2026-05-10T14:57:15Z",
+			"total": 15
+		},
+		{
 			"tag": "Prezhde_chem_ih_povesyat",
 			"release": "Прежде чем их повесят",
 			"publishedAt": "2026-05-10T13:35:14Z",
@@ -4435,12 +4459,6 @@
 			"release": "Настоящие сказки братьев Гримм.",
 			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 15
-		},
-		{
-			"tag": "Uchenik_ubiytsy",
-			"release": "Ученик убийцы ",
-			"publishedAt": "2026-05-10T14:57:15Z",
-			"total": 14
 		},
 		{
 			"tag": "Strakhi_mudretsa_Tom_1",
