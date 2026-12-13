@@ -1,6 +1,51 @@
 {
 	"events": [
 		{
+			"at": "2026-12-13T23:58:46.768Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-13T23:58:46.768Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 18
+		},
+		{
+			"at": "2026-12-13T23:58:46.768Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
+			"at": "2026-12-13T23:58:46.768Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-13T23:58:46.768Z",
+			"release": "Черный человек ",
+			"tag": "Chernyy_chelovek",
+			"asset": "Chernyy_chelovek-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
 			"at": "2026-12-13T08:03:50.112Z",
 			"release": "Молчание ягнят",
 			"tag": "Molchanie_yagnyat",
@@ -4393,8 +4438,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-13T08:03:50.112Z",
-	"total": 595,
+	"updatedAt": "2026-12-13T23:58:46.768Z",
+	"total": 600,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4416,6 +4461,12 @@
 			"total": 22
 		},
 		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
+			"total": 21
+		},
+		{
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
@@ -4428,16 +4479,10 @@
 			"total": 21
 		},
 		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 20
-		},
-		{
 			"tag": "Книга",
 			"release": "Проект «Аве Мария»",
 			"publishedAt": "2026-08-04T20:51:56Z",
-			"total": 19
+			"total": 20
 		},
 		{
 			"tag": "Master_i_Margarita",
@@ -4476,6 +4521,12 @@
 			"total": 16
 		},
 		{
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
+			"total": 16
+		},
+		{
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
@@ -4503,12 +4554,6 @@
 			"tag": "Prezhde_chem_ih_povesyat",
 			"release": "Прежде чем их повесят",
 			"publishedAt": "2026-05-10T13:35:14Z",
-			"total": 15
-		},
-		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 15
 		},
 		{
@@ -4542,6 +4587,18 @@
 			"total": 12
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 12
+		},
+		{
+			"tag": "Chernyy_chelovek",
+			"release": "Черный человек ",
+			"publishedAt": "2026-05-10T14:47:55Z",
+			"total": 12
+		},
+		{
 			"tag": "Uktytie-2",
 			"release": "Укрытие-Смена",
 			"publishedAt": "2026-10-22T19:20:14Z",
@@ -4551,18 +4608,6 @@
 			"tag": "Posledniy_dovod_koroley",
 			"release": "Последний довод королей",
 			"publishedAt": "2026-05-10T13:36:38Z",
-			"total": 11
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
-			"total": 11
-		},
-		{
-			"tag": "Chernyy_chelovek",
-			"release": "Черный человек ",
-			"publishedAt": "2026-05-10T14:47:55Z",
 			"total": 11
 		},
 		{
