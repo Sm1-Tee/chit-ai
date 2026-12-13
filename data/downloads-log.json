@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-13T08:03:50.112Z",
+			"release": "Молчание ягнят",
+			"tag": "Molchanie_yagnyat",
+			"asset": "Molchanie-yagnyat-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-13T08:03:50.112Z",
+			"release": "Черный человек ",
+			"tag": "Chernyy_chelovek",
+			"asset": "Chernyy_chelovek-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
 			"at": "2026-12-12T19:13:53.198Z",
 			"release": "Братство кольца",
 			"tag": "bratstvo_kolca",
@@ -4375,8 +4393,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-12T19:13:53.198Z",
-	"total": 593,
+	"updatedAt": "2026-12-13T08:03:50.112Z",
+	"total": 595,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4542,10 +4560,22 @@
 			"total": 11
 		},
 		{
+			"tag": "Chernyy_chelovek",
+			"release": "Черный человек ",
+			"publishedAt": "2026-05-10T14:47:55Z",
+			"total": 11
+		},
+		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
 			"release": "Артас. Восхождение Короля-лича",
 			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 11
+		},
+		{
+			"tag": "Molchanie_yagnyat",
+			"release": "Молчание ягнят",
+			"publishedAt": "2026-10-01T20:17:08Z",
+			"total": 10
 		},
 		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
@@ -4560,22 +4590,10 @@
 			"total": 10
 		},
 		{
-			"tag": "Chernyy_chelovek",
-			"release": "Черный человек ",
-			"publishedAt": "2026-05-10T14:47:55Z",
-			"total": 10
-		},
-		{
 			"tag": "Amerikanskie_bogi",
 			"release": "Amerikanskie_bogi",
 			"publishedAt": "2026-05-10T14:42:59Z",
 			"total": 10
-		},
-		{
-			"tag": "Molchanie_yagnyat",
-			"release": "Молчание ягнят",
-			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 9
 		},
 		{
 			"tag": "Prestij",
