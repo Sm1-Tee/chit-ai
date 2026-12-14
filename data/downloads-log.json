@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-14T13:29:09.651Z",
+			"release": "Франкенштейн, или Современный Прометей",
+			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
+			"asset": "Frankenshteyn_ili_Sovremennyy_Prometey-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-13T23:58:46.768Z",
 			"release": "Проект «Аве Мария»",
 			"tag": "Книга",
@@ -4438,8 +4447,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-13T23:58:46.768Z",
-	"total": 600,
+	"updatedAt": "2026-12-14T13:29:09.651Z",
+	"total": 601,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4689,6 +4698,12 @@
 			"total": 6
 		},
 		{
+			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
+			"release": "Франкенштейн, или Современный Прометей",
+			"publishedAt": "2026-05-10T14:55:16Z",
+			"total": 6
+		},
+		{
 			"tag": "Tsvet_volshebstva",
 			"release": "Цвет волшебства",
 			"publishedAt": "2026-05-10T14:51:24Z",
@@ -4698,12 +4713,6 @@
 			"tag": "Portret_Doriana_Greya",
 			"release": "Портрет Дориана Грея",
 			"publishedAt": "2026-05-10T14:39:46Z",
-			"total": 5
-		},
-		{
-			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
-			"release": "Франкенштейн, или Современный Прометей",
-			"publishedAt": "2026-05-10T14:55:16Z",
 			"total": 5
 		}
 	]
