@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-17T15:58:42.544Z",
+			"release": "imya-vetra",
+			"tag": "imya-vetra",
+			"asset": "imya-vetra-bw.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 7
+		},
+		{
+			"at": "2026-12-17T15:58:42.544Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 2
+		},
+		{
 			"at": "2026-12-16T04:57:13.241Z",
 			"release": "Хоббит, или Туда и обратно",
 			"tag": "Khobbit_ili_Tuda_i_obratno",
@@ -4474,8 +4492,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-17T09:28:24.746Z",
-	"total": 604,
+	"updatedAt": "2026-12-17T15:58:42.544Z",
+	"total": 607,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -4489,6 +4507,12 @@
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
 			"total": 25
+		},
+		{
+			"tag": "imya-vetra",
+			"release": "imya-vetra",
+			"publishedAt": "2026-05-10T12:58:58Z",
+			"total": 23
 		},
 		{
 			"tag": "1984_2",
@@ -4506,12 +4530,6 @@
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
-			"total": 21
-		},
-		{
-			"tag": "imya-vetra",
-			"release": "imya-vetra",
-			"publishedAt": "2026-05-10T12:58:58Z",
 			"total": 21
 		},
 		{
@@ -4695,15 +4713,15 @@
 			"total": 9
 		},
 		{
-			"tag": "Последний_страж",
-			"release": "Последний страж",
-			"publishedAt": "2026-09-26T15:47:23Z",
-			"total": 7
-		},
-		{
 			"tag": "Дракула",
 			"release": "ДРАКУЛА",
 			"publishedAt": "2026-07-02T16:22:13Z",
+			"total": 8
+		},
+		{
+			"tag": "Последний_страж",
+			"release": "Последний страж",
+			"publishedAt": "2026-09-26T15:47:23Z",
 			"total": 7
 		},
 		{
