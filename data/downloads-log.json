@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-18T20:42:32.262Z",
+			"release": "Миргород",
+			"tag": "Миргород",
+			"asset": "MIRGOROD-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-18T20:42:32.262Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 4
+		},
+		{
 			"at": "2026-12-18T10:17:22.997Z",
 			"release": "Укрытие-Смена",
 			"tag": "Uktytie-2",
@@ -5284,8 +5302,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-18T16:25:48.769Z",
-	"total": 695,
+	"updatedAt": "2026-12-18T20:42:32.262Z",
+	"total": 697,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5331,6 +5349,12 @@
 			"total": 22
 		},
 		{
+			"tag": "Миргород",
+			"release": "Миргород",
+			"publishedAt": "2026-07-07T12:28:03Z",
+			"total": 21
+		},
+		{
 			"tag": "Master_i_Margarita",
 			"release": "Мастер и Маргарита",
 			"publishedAt": "2026-05-10T14:49:21Z",
@@ -5340,12 +5364,6 @@
 			"tag": "черный_отряд",
 			"release": "Черный отряд",
 			"publishedAt": "2026-07-23T13:21:12Z",
-			"total": 20
-		},
-		{
-			"tag": "Миргород",
-			"release": "Миргород",
-			"publishedAt": "2026-07-07T12:28:03Z",
 			"total": 20
 		},
 		{
@@ -5508,7 +5526,7 @@
 			"tag": "Дракула",
 			"release": "ДРАКУЛА",
 			"publishedAt": "2026-07-02T16:22:13Z",
-			"total": 10
+			"total": 11
 		},
 		{
 			"tag": "Последний_страж",
