@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-19T15:59:28.745Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-19T11:26:12.393Z",
 			"release": "METRO_2033",
 			"tag": "METRO_2033",
@@ -5320,8 +5329,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-19T11:26:12.393Z",
-	"total": 699,
+	"updatedAt": "2026-12-19T15:59:28.745Z",
+	"total": 700,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5511,6 +5520,12 @@
 			"total": 12
 		},
 		{
+			"tag": "Дракула",
+			"release": "ДРАКУЛА",
+			"publishedAt": "2026-07-02T16:22:13Z",
+			"total": 12
+		},
+		{
 			"tag": "Mor_uchenik_Smerti",
 			"release": "Мор, ученик Смерти",
 			"publishedAt": "2026-05-10T14:45:04Z",
@@ -5538,12 +5553,6 @@
 			"tag": "Тени_сгущаются",
 			"release": "Тени сгущаются",
 			"publishedAt": "2026-09-06T14:54:11Z",
-			"total": 11
-		},
-		{
-			"tag": "Дракула",
-			"release": "ДРАКУЛА",
-			"publishedAt": "2026-07-02T16:22:13Z",
 			"total": 11
 		},
 		{
