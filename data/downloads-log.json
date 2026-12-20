@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-20T22:05:50.073Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-20T22:05:50.073Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 10
+		},
+		{
 			"at": "2026-12-19T22:44:28.491Z",
 			"release": "Молчание ягнят",
 			"tag": "Molchanie_yagnyat",
@@ -5356,8 +5374,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-20T18:41:52.580Z",
-	"total": 703,
+	"updatedAt": "2026-12-20T22:05:50.073Z",
+	"total": 705,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5481,6 +5499,12 @@
 			"total": 17
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 16
+		},
+		{
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
@@ -5502,12 +5526,6 @@
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
-			"total": 14
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 14
 		},
 		{
