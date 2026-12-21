@@ -1,6 +1,51 @@
 {
 	"events": [
 		{
+			"at": "2026-12-21T17:31:25.826Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-21T17:31:25.826Z",
+			"release": "Братство кольца",
+			"tag": "bratstvo_kolca",
+			"asset": "bratstvo_kolca_color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 21
+		},
+		{
+			"at": "2026-12-21T17:31:25.826Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
+			"at": "2026-12-21T17:31:25.826Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 12
+		},
+		{
+			"at": "2026-12-21T17:31:25.826Z",
+			"release": "Артас. Восхождение Короля-лича",
+			"tag": "Artas_Voskhozhdenie_Korolya-licha",
+			"asset": "Artas_Voskhozhdenie_Korolya-licha-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
 			"at": "2026-12-21T07:38:47.346Z",
 			"release": "Дюна",
 			"tag": "Dyuna",
@@ -5383,8 +5428,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-21T07:38:47.346Z",
-	"total": 706,
+	"updatedAt": "2026-12-21T17:31:25.826Z",
+	"total": 711,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5397,7 +5442,7 @@
 			"tag": "bratstvo_kolca",
 			"release": "Братство кольца",
 			"publishedAt": "2026-06-06T19:17:42Z",
-			"total": 27
+			"total": 28
 		},
 		{
 			"tag": "imya-vetra",
@@ -5454,15 +5499,21 @@
 			"total": 20
 		},
 		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 19
+		},
+		{
 			"tag": "warcraft",
 			"release": "Рождение Орды",
 			"publishedAt": "2026-09-15T14:37:51Z",
 			"total": 18
 		},
 		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
+			"tag": "Uchenik_ubiytsy",
+			"release": "Ученик убийцы ",
+			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 18
 		},
 		{
@@ -5478,15 +5529,15 @@
 			"total": 18
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 18
+		},
+		{
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
-			"total": 17
-		},
-		{
-			"tag": "Uchenik_ubiytsy",
-			"release": "Ученик убийцы ",
-			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 17
 		},
 		{
@@ -5508,12 +5559,6 @@
 			"total": 17
 		},
 		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
-			"total": 17
-		},
-		{
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
@@ -5532,6 +5577,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Artas_Voskhozhdenie_Korolya-licha",
+			"release": "Артас. Восхождение Короля-лича",
+			"publishedAt": "2026-05-10T13:37:59Z",
+			"total": 15
+		},
+		{
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
@@ -5541,12 +5592,6 @@
 			"tag": "Chernyy_chelovek",
 			"release": "Черный человек ",
 			"publishedAt": "2026-05-10T14:47:55Z",
-			"total": 14
-		},
-		{
-			"tag": "Artas_Voskhozhdenie_Korolya-licha",
-			"release": "Артас. Восхождение Короля-лича",
-			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 14
 		},
 		{
