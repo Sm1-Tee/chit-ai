@@ -1,6 +1,42 @@
 {
 	"events": [
 		{
+			"at": "2026-12-22T00:00:11.634Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 13
+		},
+		{
+			"at": "2026-12-22T00:00:11.634Z",
+			"release": "Остров проклятых",
+			"tag": "Остров_проклятых",
+			"asset": "Ostrov-proklyatyh-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 5
+		},
+		{
+			"at": "2026-12-22T00:00:11.634Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2026-12-22T00:00:11.634Z",
+			"release": "Ukrytie",
+			"tag": "Ukrytie",
+			"asset": "Ukrytie-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 30
+		},
+		{
 			"at": "2026-12-21T17:31:25.826Z",
 			"release": "Вечера на хуторе близ Диканьки",
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
@@ -5428,15 +5464,15 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-21T17:31:25.826Z",
-	"total": 711,
+	"updatedAt": "2026-12-22T00:00:11.634Z",
+	"total": 716,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
 			"tag": "Ukrytie",
 			"release": "Ukrytie",
 			"publishedAt": "2026-05-10T14:56:12Z",
-			"total": 41
+			"total": 42
 		},
 		{
 			"tag": "bratstvo_kolca",
@@ -5499,6 +5535,12 @@
 			"total": 20
 		},
 		{
+			"tag": "Uchenik_ubiytsy",
+			"release": "Ученик убийцы ",
+			"publishedAt": "2026-05-10T14:57:15Z",
+			"total": 20
+		},
+		{
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
 			"release": "Вечера на хуторе близ Диканьки",
 			"publishedAt": "2026-07-05T18:38:06Z",
@@ -5508,12 +5550,6 @@
 			"tag": "warcraft",
 			"release": "Рождение Орды",
 			"publishedAt": "2026-09-15T14:37:51Z",
-			"total": 18
-		},
-		{
-			"tag": "Uchenik_ubiytsy",
-			"release": "Ученик убийцы ",
-			"publishedAt": "2026-05-10T14:57:15Z",
 			"total": 18
 		},
 		{
@@ -5562,7 +5598,7 @@
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 15
+			"total": 16
 		},
 		{
 			"tag": "METRO_2033",
@@ -5607,6 +5643,12 @@
 			"total": 13
 		},
 		{
+			"tag": "Дракула",
+			"release": "ДРАКУЛА",
+			"publishedAt": "2026-07-02T16:22:13Z",
+			"total": 13
+		},
+		{
 			"tag": "Posledniy_dovod_koroley",
 			"release": "Последний довод королей",
 			"publishedAt": "2026-05-10T13:36:38Z",
@@ -5616,12 +5658,6 @@
 			"tag": "Пламя-и-кровь-Кровь-драконов",
 			"release": "Пламя и кровь. Кровь драконов",
 			"publishedAt": "2026-08-17T22:02:34Z",
-			"total": 12
-		},
-		{
-			"tag": "Дракула",
-			"release": "ДРАКУЛА",
-			"publishedAt": "2026-07-02T16:22:13Z",
 			"total": 12
 		},
 		{
