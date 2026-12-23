@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-23T20:25:36.876Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-color.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 14
+		},
+		{
+			"at": "2026-12-23T20:25:36.876Z",
+			"release": "Цвет волшебства",
+			"tag": "Tsvet_volshebstva",
+			"asset": "Tsvet_volshebstva-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 5
+		},
+		{
 			"at": "2026-12-23T14:43:20.801Z",
 			"release": "Остров проклятых",
 			"tag": "Остров_проклятых",
@@ -5671,8 +5689,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-23T14:43:20.801Z",
-	"total": 751,
+	"updatedAt": "2026-12-23T20:25:36.876Z",
+	"total": 754,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5742,6 +5760,12 @@
 			"total": 22
 		},
 		{
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
+			"total": 22
+		},
+		{
 			"tag": "Остров_проклятых",
 			"release": "Остров проклятых",
 			"publishedAt": "2026-07-27T18:05:59Z",
@@ -5769,12 +5793,6 @@
 			"tag": "Piknik_na_obochine",
 			"release": "Пикник на обочине",
 			"publishedAt": "2026-05-10T14:46:02Z",
-			"total": 20
-		},
-		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 20
 		},
 		{
@@ -5916,6 +5934,12 @@
 			"total": 8
 		},
 		{
+			"tag": "Tsvet_volshebstva",
+			"release": "Цвет волшебства",
+			"publishedAt": "2026-05-10T14:51:24Z",
+			"total": 8
+		},
+		{
 			"tag": "Strannaya_istoriya_doktora_Dzhekila_i_mistera_Khayda",
 			"release": "Странная история доктора Джекила и мистера Хайда ",
 			"publishedAt": "2026-05-10T14:52:34Z",
@@ -5926,12 +5950,6 @@
 			"release": "Франкенштейн, или Современный Прометей",
 			"publishedAt": "2026-05-10T14:55:16Z",
 			"total": 8
-		},
-		{
-			"tag": "Tsvet_volshebstva",
-			"release": "Цвет волшебства",
-			"publishedAt": "2026-05-10T14:51:24Z",
-			"total": 7
 		},
 		{
 			"tag": "Portret_Doriana_Greya",
