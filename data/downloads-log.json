@@ -1,6 +1,69 @@
 {
 	"events": [
 		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Остров проклятых",
+			"tag": "Остров_проклятых",
+			"asset": "Ostrov-proklyatyh-BW.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 10
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-BW.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 6
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 18
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-bw.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 6
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-bw.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 8
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "Мастер и Маргарита",
+			"tag": "Master_i_Margarita",
+			"asset": "Master_i_Margarita-bw.epub",
+			"variant": "bw",
+			"delta": 2,
+			"total": 9
+		},
+		{
+			"at": "2026-12-23T14:43:20.801Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-23T06:58:19.372Z",
 			"release": "Две крепости",
 			"tag": "dve-kreposti",
@@ -5608,8 +5671,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-23T06:58:19.372Z",
-	"total": 738,
+	"updatedAt": "2026-12-23T14:43:20.801Z",
+	"total": 751,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5634,6 +5697,18 @@
 			"tag": "1984_2",
 			"release": "1984",
 			"publishedAt": "2026-08-08T18:06:59Z",
+			"total": 24
+		},
+		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 24
+		},
+		{
+			"tag": "Master_i_Margarita",
+			"release": "Мастер и Маргарита",
+			"publishedAt": "2026-05-10T14:49:21Z",
 			"total": 24
 		},
 		{
@@ -5667,10 +5742,10 @@
 			"total": 22
 		},
 		{
-			"tag": "Master_i_Margarita",
-			"release": "Мастер и Маргарита",
-			"publishedAt": "2026-05-10T14:49:21Z",
-			"total": 22
+			"tag": "Остров_проклятых",
+			"release": "Остров проклятых",
+			"publishedAt": "2026-07-27T18:05:59Z",
+			"total": 21
 		},
 		{
 			"tag": "Миргород",
@@ -5691,9 +5766,15 @@
 			"total": 20
 		},
 		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
+			"total": 20
+		},
+		{
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 20
 		},
 		{
@@ -5703,28 +5784,10 @@
 			"total": 19
 		},
 		{
-			"tag": "Остров_проклятых",
-			"release": "Остров проклятых",
-			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 19
-		},
-		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 19
-		},
-		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
-			"total": 18
-		},
-		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
-			"total": 18
 		},
 		{
 			"tag": "Khobbit_ili_Tuda_i_obratno",
@@ -5748,7 +5811,7 @@
 			"tag": "METRO_2033",
 			"release": "METRO_2033",
 			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 16
+			"total": 17
 		},
 		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
