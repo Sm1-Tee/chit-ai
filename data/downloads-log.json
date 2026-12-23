@@ -1,6 +1,24 @@
 {
 	"events": [
 		{
+			"at": "2026-12-23T06:58:19.372Z",
+			"release": "Две крепости",
+			"tag": "dve-kreposti",
+			"asset": "dve-kreposti-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-23T06:58:19.372Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 8
+		},
+		{
 			"at": "2026-12-23T00:58:54.655Z",
 			"release": "Последний довод королей",
 			"tag": "Posledniy_dovod_koroley",
@@ -5590,8 +5608,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-23T00:58:54.655Z",
-	"total": 736,
+	"updatedAt": "2026-12-23T06:58:19.372Z",
+	"total": 738,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5661,6 +5679,12 @@
 			"total": 21
 		},
 		{
+			"tag": "dve-kreposti",
+			"release": "Две крепости",
+			"publishedAt": "2026-06-18T00:17:50Z",
+			"total": 21
+		},
+		{
 			"tag": "черный_отряд",
 			"release": "Черный отряд",
 			"publishedAt": "2026-07-23T13:21:12Z",
@@ -5670,12 +5694,6 @@
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
 			"release": "Вечера на хуторе близ Диканьки",
 			"publishedAt": "2026-07-05T18:38:06Z",
-			"total": 20
-		},
-		{
-			"tag": "dve-kreposti",
-			"release": "Две крепости",
-			"publishedAt": "2026-06-18T00:17:50Z",
 			"total": 20
 		},
 		{
@@ -5727,16 +5745,16 @@
 			"total": 17
 		},
 		{
+			"tag": "METRO_2033",
+			"release": "METRO_2033",
+			"publishedAt": "2026-05-10T14:38:34Z",
+			"total": 16
+		},
+		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
 			"release": "Артас. Восхождение Короля-лича",
 			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 16
-		},
-		{
-			"tag": "METRO_2033",
-			"release": "METRO_2033",
-			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 15
 		},
 		{
 			"tag": "Esli_vse_koshki_v_mire_ischeznut",
