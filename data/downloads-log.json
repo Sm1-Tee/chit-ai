@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-24T00:37:42.095Z",
+			"release": "Укрытие-Смена",
+			"tag": "Uktytie-2",
+			"asset": "ukrytie-2-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
 			"at": "2026-12-23T20:25:36.876Z",
 			"release": "Настоящие сказки братьев Гримм.",
 			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
@@ -5689,8 +5698,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-23T20:25:36.876Z",
-	"total": 754,
+	"updatedAt": "2026-12-24T00:37:42.095Z",
+	"total": 755,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5844,6 +5853,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Uktytie-2",
+			"release": "Укрытие-Смена",
+			"publishedAt": "2026-10-22T19:20:14Z",
+			"total": 14
+		},
+		{
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
@@ -5860,12 +5875,6 @@
 			"release": "Черный человек ",
 			"publishedAt": "2026-05-10T14:47:55Z",
 			"total": 14
-		},
-		{
-			"tag": "Uktytie-2",
-			"release": "Укрытие-Смена",
-			"publishedAt": "2026-10-22T19:20:14Z",
-			"total": 13
 		},
 		{
 			"tag": "Molchanie_yagnyat",
