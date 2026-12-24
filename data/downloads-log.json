@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-24T14:45:36.443Z",
+			"release": "imya-vetra",
+			"tag": "imya-vetra",
+			"asset": "imya-vetra-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 18
+		},
+		{
+			"at": "2026-12-24T14:45:36.443Z",
+			"release": "METRO_2033",
+			"tag": "METRO_2033",
+			"asset": "METRO_2033-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-24T14:45:36.443Z",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"asset": "Esli_vse_koshki_v_mire_ischeznut-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-24T00:37:42.095Z",
 			"release": "Укрытие-Смена",
 			"tag": "Uktytie-2",
@@ -5698,8 +5725,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-24T06:59:45.461Z",
-	"total": 755,
+	"updatedAt": "2026-12-24T14:45:36.443Z",
+	"total": 758,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5718,7 +5745,7 @@
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
-			"total": 25
+			"total": 26
 		},
 		{
 			"tag": "1984_2",
@@ -5817,6 +5844,12 @@
 			"total": 19
 		},
 		{
+			"tag": "METRO_2033",
+			"release": "METRO_2033",
+			"publishedAt": "2026-05-10T14:38:34Z",
+			"total": 18
+		},
+		{
 			"tag": "Khobbit_ili_Tuda_i_obratno",
 			"release": "Хоббит, или Туда и обратно",
 			"publishedAt": "2026-05-10T13:31:42Z",
@@ -5835,22 +5868,16 @@
 			"total": 17
 		},
 		{
-			"tag": "METRO_2033",
-			"release": "METRO_2033",
-			"publishedAt": "2026-05-10T14:38:34Z",
-			"total": 17
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"publishedAt": "2026-05-10T14:44:06Z",
+			"total": 16
 		},
 		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
 			"release": "Артас. Восхождение Короля-лича",
 			"publishedAt": "2026-05-10T13:37:59Z",
 			"total": 16
-		},
-		{
-			"tag": "Esli_vse_koshki_v_mire_ischeznut",
-			"release": "Esli_vse_koshki_v_mire_ischeznut",
-			"publishedAt": "2026-05-10T14:44:06Z",
-			"total": 15
 		},
 		{
 			"tag": "Uktytie-2",
