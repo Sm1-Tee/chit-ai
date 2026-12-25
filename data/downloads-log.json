@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-25T14:59:14.915Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 7
+		},
+		{
 			"at": "2026-12-24T20:26:50.856Z",
 			"release": "Укрытие-Смена",
 			"tag": "Uktytie-2",
@@ -5743,8 +5752,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-25T07:20:51.817Z",
-	"total": 760,
+	"updatedAt": "2026-12-25T14:59:14.915Z",
+	"total": 761,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5850,15 +5859,15 @@
 			"total": 20
 		},
 		{
-			"tag": "warcraft",
-			"release": "Рождение Орды",
-			"publishedAt": "2026-09-15T14:37:51Z",
-			"total": 19
-		},
-		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 20
+		},
+		{
+			"tag": "warcraft",
+			"release": "Рождение Орды",
+			"publishedAt": "2026-09-15T14:37:51Z",
 			"total": 19
 		},
 		{
