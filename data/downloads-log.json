@@ -5752,7 +5752,7 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-25T20:28:36.210Z",
+	"updatedAt": "2026-12-26T00:26:46.924Z",
 	"total": 761,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
@@ -6019,6 +6019,12 @@
 			"release": "Портрет Дориана Грея",
 			"publishedAt": "2026-05-10T14:39:46Z",
 			"total": 7
+		},
+		{
+			"tag": "king_return",
+			"release": "Возвращение короля",
+			"publishedAt": "2026-12-26T00:06:11Z",
+			"total": 0
 		}
 	]
 }
