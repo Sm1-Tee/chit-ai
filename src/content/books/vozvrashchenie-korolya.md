@@ -2,7 +2,7 @@
 pubDate: 2026-12-26
 title: "Возвращение Короля"
 author: "Джон Рональд Руэл Толкин"
-genre: "Эпическое фэнтези, Роман, Эпос1:59 AM·"
+genre: "Эпическое фэнтези, Роман, Эпос"
 coverImage: "../../assets/books/vozvrashchenie-korolya/cover.png"
 exampleImages:
   - "../../assets/books/vozvrashchenie-korolya/example-1.png"
