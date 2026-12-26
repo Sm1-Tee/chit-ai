@@ -1,6 +1,114 @@
 {
 	"events": [
 		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-COLOR.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 19
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Молчание ягнят",
+			"tag": "Molchanie_yagnyat",
+			"asset": "Molchanie-yagnyat-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 12
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Престиж",
+			"tag": "Prestij",
+			"asset": "Prestij-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Остров проклятых",
+			"tag": "Остров_проклятых",
+			"asset": "Ostrov-proklyatyh-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 12
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Побег из Шоушенка",
+			"tag": "Побег_из_Шоушенка",
+			"asset": "Pobeg_iz_Shoushenka_COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 11
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Трудно быть богом",
+			"tag": "Трудно_быть_богом",
+			"asset": "Trudno_byt._bogom-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 20
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Миргород",
+			"tag": "Миргород",
+			"asset": "MIRGOROD-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 17
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 19
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Франкенштейн, или Современный Прометей",
+			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
+			"asset": "Frankenshteyn_ili_Sovremennyy_Prometey-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-26T22:36:51.941Z",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"asset": "Esli_vse_koshki_v_mire_ischeznut-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
 			"at": "2026-12-26T18:37:18.031Z",
 			"release": "Дюна",
 			"tag": "Dyuna",
@@ -5779,8 +5887,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-26T18:37:18.031Z",
-	"total": 764,
+	"updatedAt": "2026-12-26T22:36:51.941Z",
+	"total": 777,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5802,15 +5910,27 @@
 			"total": 26
 		},
 		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 25
+		},
+		{
 			"tag": "1984_2",
 			"release": "1984",
 			"publishedAt": "2026-08-08T18:06:59Z",
 			"total": 24
 		},
 		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
+			"tag": "Книга",
+			"release": "Проект «Аве Мария»",
+			"publishedAt": "2026-08-04T20:51:56Z",
+			"total": 24
+		},
+		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
 			"total": 24
 		},
 		{
@@ -5820,21 +5940,27 @@
 			"total": 24
 		},
 		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 23
-		},
-		{
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
 			"total": 23
 		},
 		{
-			"tag": "Книга",
-			"release": "Проект «Аве Мария»",
-			"publishedAt": "2026-08-04T20:51:56Z",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
+			"total": 23
+		},
+		{
+			"tag": "Остров_проклятых",
+			"release": "Остров проклятых",
+			"publishedAt": "2026-07-27T18:05:59Z",
+			"total": 22
+		},
+		{
+			"tag": "Миргород",
+			"release": "Миргород",
+			"publishedAt": "2026-07-07T12:28:03Z",
 			"total": 22
 		},
 		{
@@ -5850,33 +5976,21 @@
 			"total": 22
 		},
 		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
-			"total": 22
-		},
-		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 22
 		},
 		{
-			"tag": "Остров_проклятых",
-			"release": "Остров проклятых",
-			"publishedAt": "2026-07-27T18:05:59Z",
-			"total": 21
-		},
-		{
-			"tag": "Миргород",
-			"release": "Миргород",
-			"publishedAt": "2026-07-07T12:28:03Z",
-			"total": 21
-		},
-		{
 			"tag": "dve-kreposti",
 			"release": "Две крепости",
 			"publishedAt": "2026-06-18T00:17:50Z",
+			"total": 21
+		},
+		{
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
 			"total": 21
 		},
 		{
@@ -5886,16 +6000,16 @@
 			"total": 20
 		},
 		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
-			"total": 20
-		},
-		{
 			"tag": "warcraft",
 			"release": "Рождение Орды",
 			"publishedAt": "2026-09-15T14:37:51Z",
 			"total": 19
+		},
+		{
+			"tag": "Побег_из_Шоушенка",
+			"release": "Побег из Шоушенка",
+			"publishedAt": "2026-07-25T16:49:08Z",
+			"total": 18
 		},
 		{
 			"tag": "METRO_2033",
@@ -5910,12 +6024,6 @@
 			"total": 18
 		},
 		{
-			"tag": "Побег_из_Шоушенка",
-			"release": "Побег из Шоушенка",
-			"publishedAt": "2026-07-25T16:49:08Z",
-			"total": 17
-		},
-		{
 			"tag": "Prezhde_chem_ih_povesyat",
 			"release": "Прежде чем их повесят",
 			"publishedAt": "2026-05-10T13:35:14Z",
@@ -5925,7 +6033,7 @@
 			"tag": "Esli_vse_koshki_v_mire_ischeznut",
 			"release": "Esli_vse_koshki_v_mire_ischeznut",
 			"publishedAt": "2026-05-10T14:44:06Z",
-			"total": 16
+			"total": 17
 		},
 		{
 			"tag": "Artas_Voskhozhdenie_Korolya-licha",
@@ -5938,6 +6046,12 @@
 			"release": "Укрытие-Смена",
 			"publishedAt": "2026-10-22T19:20:14Z",
 			"total": 15
+		},
+		{
+			"tag": "Molchanie_yagnyat",
+			"release": "Молчание ягнят",
+			"publishedAt": "2026-10-01T20:17:08Z",
+			"total": 14
 		},
 		{
 			"tag": "Korolevskiy_ubiytsa",
@@ -5958,12 +6072,6 @@
 			"total": 14
 		},
 		{
-			"tag": "Molchanie_yagnyat",
-			"release": "Молчание ягнят",
-			"publishedAt": "2026-10-01T20:17:08Z",
-			"total": 13
-		},
-		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
 			"release": "Пламя и кровь. Кровь драконов",
 			"publishedAt": "2026-08-17T22:02:34Z",
@@ -5982,6 +6090,12 @@
 			"total": 13
 		},
 		{
+			"tag": "Prestij",
+			"release": "Престиж",
+			"publishedAt": "2026-09-11T22:26:58Z",
+			"total": 12
+		},
+		{
 			"tag": "Krov_i_zhelezo",
 			"release": "Кровь и железо",
 			"publishedAt": "2026-05-10T13:33:54Z",
@@ -5992,12 +6106,6 @@
 			"release": "Amerikanskie_bogi",
 			"publishedAt": "2026-05-10T14:42:59Z",
 			"total": 12
-		},
-		{
-			"tag": "Prestij",
-			"release": "Престиж",
-			"publishedAt": "2026-09-11T22:26:58Z",
-			"total": 11
 		},
 		{
 			"tag": "Тени_сгущаются",
@@ -6018,6 +6126,12 @@
 			"total": 10
 		},
 		{
+			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
+			"release": "Франкенштейн, или Современный Прометей",
+			"publishedAt": "2026-05-10T14:55:16Z",
+			"total": 9
+		},
+		{
 			"tag": "1984",
 			"release": "1984",
 			"publishedAt": "2026-05-10T14:50:17Z",
@@ -6033,12 +6147,6 @@
 			"tag": "Strannaya_istoriya_doktora_Dzhekila_i_mistera_Khayda",
 			"release": "Странная история доктора Джекила и мистера Хайда ",
 			"publishedAt": "2026-05-10T14:52:34Z",
-			"total": 8
-		},
-		{
-			"tag": "Frankenshteyn_ili_Sovremennyy_Prometey",
-			"release": "Франкенштейн, или Современный Прометей",
-			"publishedAt": "2026-05-10T14:55:16Z",
 			"total": 8
 		},
 		{
