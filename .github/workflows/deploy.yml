@@ -68,3 +68,24 @@ jobs:
               exit 1
             fi
           fi
+
+      - name: Trigger root site sync
+        env:
+          SYNC_SITE_TOKEN: ${{ secrets.SYNC_SITE_TOKEN }}
+        run: |
+          if [ -z "$SYNC_SITE_TOKEN" ]; then
+            echo 'SYNC_SITE_TOKEN secret is missing'
+            exit 1
+          fi
+          status=$(curl -sS -o /tmp/dispatch_resp.txt -w '%{http_code}' -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SYNC_SITE_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/Sm1-Tee/sm1-tee.github.io/dispatches \
+            -d '{"event_type":"sync-site"}')
+          if [ "$status" != "204" ]; then
+            echo "Dispatch failed with HTTP $status"
+            cat /tmp/dispatch_resp.txt
+            exit 1
+          fi
+          echo "Root site sync dispatched (HTTP $status)"
