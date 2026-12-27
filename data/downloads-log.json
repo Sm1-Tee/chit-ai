@@ -1,6 +1,78 @@
 {
 	"events": [
 		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Миргород",
+			"tag": "Миргород",
+			"asset": "MIRGOROD-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 18
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 6
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "ДРАКУЛА",
+			"tag": "Дракула",
+			"asset": "Drakula-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 7
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Вечера на хуторе близ Диканьки",
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"asset": "Vechera.na.khutore.bliz.Dikanki-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 20
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Пикник на обочине",
+			"tag": "Piknik_na_obochine",
+			"asset": "Piknik_na_obochine-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Настоящие сказки братьев Гримм.",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"asset": "Nastoyashchie_skazki_bratyev_Grimm-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
+			"at": "2026-12-27T16:27:19.702Z",
+			"release": "Мастер и Маргарита",
+			"tag": "Master_i_Margarita",
+			"asset": "Master_i_Margarita-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
 			"at": "2026-12-27T09:10:25.450Z",
 			"release": "Молчание ягнят",
 			"tag": "Molchanie_yagnyat",
@@ -5941,8 +6013,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-27T09:10:25.450Z",
-	"total": 783,
+	"updatedAt": "2026-12-27T16:27:19.702Z",
+	"total": 791,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -5958,15 +6030,21 @@
 			"total": 28
 		},
 		{
+			"tag": "Вечера_на_хуторе_близ_Диканьки",
+			"release": "Вечера на хуторе близ Диканьки",
+			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 27
+		},
+		{
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
 			"total": 26
 		},
 		{
-			"tag": "Вечера_на_хуторе_близ_Диканьки",
-			"release": "Вечера на хуторе близ Диканьки",
-			"publishedAt": "2026-07-05T18:38:06Z",
+			"tag": "Master_i_Margarita",
+			"release": "Мастер и Маргарита",
+			"publishedAt": "2026-05-10T14:49:21Z",
 			"total": 25
 		},
 		{
@@ -5988,10 +6066,16 @@
 			"total": 24
 		},
 		{
-			"tag": "Master_i_Margarita",
-			"release": "Мастер и Маргарита",
-			"publishedAt": "2026-05-10T14:49:21Z",
+			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
+			"release": "Настоящие сказки братьев Гримм.",
+			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 24
+		},
+		{
+			"tag": "Миргород",
+			"release": "Миргород",
+			"publishedAt": "2026-07-07T12:28:03Z",
+			"total": 23
 		},
 		{
 			"tag": "Strakhi_mudretsa_Tom_2",
@@ -6003,12 +6087,6 @@
 			"tag": "Uchenik_ubiytsy",
 			"release": "Ученик убийцы ",
 			"publishedAt": "2026-05-10T14:57:15Z",
-			"total": 23
-		},
-		{
-			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
-			"release": "Настоящие сказки братьев Гримм.",
-			"publishedAt": "2026-05-10T14:54:17Z",
 			"total": 23
 		},
 		{
@@ -6024,15 +6102,15 @@
 			"total": 22
 		},
 		{
-			"tag": "Миргород",
-			"release": "Миргород",
-			"publishedAt": "2026-07-07T12:28:03Z",
-			"total": 22
-		},
-		{
 			"tag": "Strakhi_mudretsa_Tom_1",
 			"release": "Страхи мудреца. Том 1",
 			"publishedAt": "2026-05-10T13:40:37Z",
+			"total": 22
+		},
+		{
+			"tag": "Piknik_na_obochine",
+			"release": "Пикник на обочине",
+			"publishedAt": "2026-05-10T14:46:02Z",
 			"total": 22
 		},
 		{
@@ -6045,12 +6123,6 @@
 			"tag": "dve-kreposti",
 			"release": "Две крепости",
 			"publishedAt": "2026-06-18T00:17:50Z",
-			"total": 21
-		},
-		{
-			"tag": "Piknik_na_obochine",
-			"release": "Пикник на обочине",
-			"publishedAt": "2026-05-10T14:46:02Z",
 			"total": 21
 		},
 		{
@@ -6108,6 +6180,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Дракула",
+			"release": "ДРАКУЛА",
+			"publishedAt": "2026-07-02T16:22:13Z",
+			"total": 15
+		},
+		{
 			"tag": "Korolevskiy_ubiytsa",
 			"release": "Королевский убийца",
 			"publishedAt": "2026-06-03T22:54:17Z",
@@ -6129,12 +6207,6 @@
 			"tag": "Пламя-и-кровь-Кровь-драконов",
 			"release": "Пламя и кровь. Кровь драконов",
 			"publishedAt": "2026-08-17T22:02:34Z",
-			"total": 13
-		},
-		{
-			"tag": "Дракула",
-			"release": "ДРАКУЛА",
-			"publishedAt": "2026-07-02T16:22:13Z",
 			"total": 13
 		},
 		{
