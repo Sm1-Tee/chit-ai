@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-27T20:53:05.253Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2026-12-27T16:27:19.702Z",
 			"release": "Миргород",
 			"tag": "Миргород",
@@ -6013,8 +6022,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-27T16:27:19.702Z",
-	"total": 791,
+	"updatedAt": "2026-12-27T20:53:05.253Z",
+	"total": 792,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6072,6 +6081,12 @@
 			"total": 24
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 24
+		},
+		{
 			"tag": "Миргород",
 			"release": "Миргород",
 			"publishedAt": "2026-07-07T12:28:03Z",
@@ -6087,12 +6102,6 @@
 			"tag": "Uchenik_ubiytsy",
 			"release": "Ученик убийцы ",
 			"publishedAt": "2026-05-10T14:57:15Z",
-			"total": 23
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 23
 		},
 		{
