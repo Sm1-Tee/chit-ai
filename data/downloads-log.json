@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-28T00:32:45.343Z",
+			"release": "Сияние",
+			"tag": "shine",
+			"asset": "shine-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 1
+		},
+		{
 			"at": "2026-12-27T20:53:05.253Z",
 			"release": "Дюна",
 			"tag": "Dyuna",
@@ -6022,8 +6031,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-27T20:53:05.253Z",
-	"total": 792,
+	"updatedAt": "2026-12-28T00:32:45.343Z",
+	"total": 793,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6289,6 +6298,12 @@
 			"release": "Портрет Дориана Грея",
 			"publishedAt": "2026-05-10T14:39:46Z",
 			"total": 7
+		},
+		{
+			"tag": "shine",
+			"release": "Сияние",
+			"publishedAt": "2026-12-27T21:35:53Z",
+			"total": 1
 		},
 		{
 			"tag": "king_return",
