@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-28T18:28:55.017Z",
+			"release": "Проект «Аве Мария»",
+			"tag": "Книга",
+			"asset": "Proekt-Ave-Mariya-COLOR.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 21
+		},
+		{
+			"at": "2026-12-28T18:28:55.017Z",
+			"release": "Сияние",
+			"tag": "shine",
+			"asset": "shine-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 2
+		},
+		{
+			"at": "2026-12-28T18:28:55.017Z",
+			"release": "Престиж",
+			"tag": "Prestij",
+			"asset": "Prestij-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 7
+		},
+		{
 			"at": "2026-12-28T00:32:45.343Z",
 			"release": "Сияние",
 			"tag": "shine",
@@ -6031,8 +6058,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-28T07:41:09.761Z",
-	"total": 793,
+	"updatedAt": "2026-12-28T18:28:55.017Z",
+	"total": 797,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6054,6 +6081,12 @@
 			"total": 27
 		},
 		{
+			"tag": "Книга",
+			"release": "Проект «Аве Мария»",
+			"publishedAt": "2026-08-04T20:51:56Z",
+			"total": 26
+		},
+		{
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
@@ -6069,12 +6102,6 @@
 			"tag": "1984_2",
 			"release": "1984",
 			"publishedAt": "2026-08-08T18:06:59Z",
-			"total": 24
-		},
-		{
-			"tag": "Книга",
-			"release": "Проект «Аве Мария»",
-			"publishedAt": "2026-08-04T20:51:56Z",
 			"total": 24
 		},
 		{
@@ -6222,6 +6249,12 @@
 			"total": 14
 		},
 		{
+			"tag": "Prestij",
+			"release": "Престиж",
+			"publishedAt": "2026-09-11T22:26:58Z",
+			"total": 13
+		},
+		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
 			"release": "Пламя и кровь. Кровь драконов",
 			"publishedAt": "2026-08-17T22:02:34Z",
@@ -6232,12 +6265,6 @@
 			"release": "Мор, ученик Смерти",
 			"publishedAt": "2026-05-10T14:45:04Z",
 			"total": 13
-		},
-		{
-			"tag": "Prestij",
-			"release": "Престиж",
-			"publishedAt": "2026-09-11T22:26:58Z",
-			"total": 12
 		},
 		{
 			"tag": "Тени_сгущаются",
@@ -6303,7 +6330,7 @@
 			"tag": "shine",
 			"release": "Сияние",
 			"publishedAt": "2026-12-27T21:35:53Z",
-			"total": 1
+			"total": 2
 		},
 		{
 			"tag": "king_return",
