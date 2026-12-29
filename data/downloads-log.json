@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-29T09:50:42.781Z",
+			"release": "Сияние",
+			"tag": "shine",
+			"asset": "shine-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 4
+		},
+		{
 			"at": "2026-12-29T02:03:02.971Z",
 			"release": "Сияние",
 			"tag": "shine",
@@ -6085,8 +6094,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-29T02:03:02.971Z",
-	"total": 800,
+	"updatedAt": "2026-12-29T09:50:42.781Z",
+	"total": 801,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6357,7 +6366,7 @@
 			"tag": "shine",
 			"release": "Сияние",
 			"publishedAt": "2026-12-27T21:35:53Z",
-			"total": 3
+			"total": 4
 		},
 		{
 			"tag": "king_return",
