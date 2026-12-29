@@ -1,6 +1,33 @@
 {
 	"events": [
 		{
+			"at": "2026-12-29T02:03:02.971Z",
+			"release": "Сияние",
+			"tag": "shine",
+			"asset": "shine-COLOR.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 3
+		},
+		{
+			"at": "2026-12-29T02:03:02.971Z",
+			"release": "Рождение Орды",
+			"tag": "warcraft",
+			"asset": "Rozhdenie-ordy-COLOr.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 15
+		},
+		{
+			"at": "2026-12-29T02:03:02.971Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 16
+		},
+		{
 			"at": "2026-12-28T18:28:55.017Z",
 			"release": "Проект «Аве Мария»",
 			"tag": "Книга",
@@ -6058,8 +6085,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-28T18:28:55.017Z",
-	"total": 797,
+	"updatedAt": "2026-12-29T02:03:02.971Z",
+	"total": 800,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6099,6 +6126,12 @@
 			"total": 25
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 25
+		},
+		{
 			"tag": "1984_2",
 			"release": "1984",
 			"publishedAt": "2026-08-08T18:06:59Z",
@@ -6114,12 +6147,6 @@
 			"tag": "Nastoyashchie_skazki_bratyev_Grimm",
 			"release": "Настоящие сказки братьев Гримм.",
 			"publishedAt": "2026-05-10T14:54:17Z",
-			"total": 24
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 24
 		},
 		{
@@ -6174,7 +6201,7 @@
 			"tag": "warcraft",
 			"release": "Рождение Орды",
 			"publishedAt": "2026-09-15T14:37:51Z",
-			"total": 19
+			"total": 20
 		},
 		{
 			"tag": "Побег_из_Шоушенка",
@@ -6330,7 +6357,7 @@
 			"tag": "shine",
 			"release": "Сияние",
 			"publishedAt": "2026-12-27T21:35:53Z",
-			"total": 2
+			"total": 3
 		},
 		{
 			"tag": "king_return",
