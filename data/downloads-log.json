@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-29T17:41:15.436Z",
+			"release": "Престиж",
+			"tag": "Prestij",
+			"asset": "Prestij-BW.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 7
+		},
+		{
 			"at": "2026-12-29T09:50:42.781Z",
 			"release": "Сияние",
 			"tag": "shine",
@@ -6094,8 +6103,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-29T09:50:42.781Z",
-	"total": 801,
+	"updatedAt": "2026-12-29T17:41:15.436Z",
+	"total": 802,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6273,6 +6282,12 @@
 			"total": 15
 		},
 		{
+			"tag": "Prestij",
+			"release": "Престиж",
+			"publishedAt": "2026-09-11T22:26:58Z",
+			"total": 14
+		},
+		{
 			"tag": "Posledniy_dovod_koroley",
 			"release": "Последний довод королей",
 			"publishedAt": "2026-05-10T13:36:38Z",
@@ -6283,12 +6298,6 @@
 			"release": "Черный человек ",
 			"publishedAt": "2026-05-10T14:47:55Z",
 			"total": 14
-		},
-		{
-			"tag": "Prestij",
-			"release": "Престиж",
-			"publishedAt": "2026-09-11T22:26:58Z",
-			"total": 13
 		},
 		{
 			"tag": "Пламя-и-кровь-Кровь-драконов",
