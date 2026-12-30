@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-30T03:36:31.917Z",
+			"release": "Страхи мудреца. Том 2",
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"asset": "Strakhi_mudretsa_Tom_2-bw.epub",
+			"variant": "bw",
+			"delta": 4,
+			"total": 13
+		},
+		{
 			"at": "2026-12-29T17:41:15.436Z",
 			"release": "Престиж",
 			"tag": "Prestij",
@@ -6103,8 +6112,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-29T23:01:20.323Z",
-	"total": 802,
+	"updatedAt": "2026-12-30T03:36:31.917Z",
+	"total": 806,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6123,6 +6132,12 @@
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
 			"release": "Вечера на хуторе близ Диканьки",
 			"publishedAt": "2026-07-05T18:38:06Z",
+			"total": 27
+		},
+		{
+			"tag": "Strakhi_mudretsa_Tom_2",
+			"release": "Страхи мудреца. Том 2",
+			"publishedAt": "2026-05-20T15:34:19Z",
 			"total": 27
 		},
 		{
@@ -6171,12 +6186,6 @@
 			"tag": "Миргород",
 			"release": "Миргород",
 			"publishedAt": "2026-07-07T12:28:03Z",
-			"total": 23
-		},
-		{
-			"tag": "Strakhi_mudretsa_Tom_2",
-			"release": "Страхи мудреца. Том 2",
-			"publishedAt": "2026-05-20T15:34:19Z",
 			"total": 23
 		},
 		{
