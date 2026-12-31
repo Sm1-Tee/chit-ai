@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-31T21:41:56.772Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 17
+		},
+		{
 			"at": "2026-12-31T15:35:14.851Z",
 			"release": "METRO_2033",
 			"tag": "METRO_2033",
@@ -6130,8 +6139,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-31T15:35:14.851Z",
-	"total": 808,
+	"updatedAt": "2026-12-31T21:41:56.772Z",
+	"total": 809,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6159,6 +6168,12 @@
 			"total": 27
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 27
+		},
+		{
 			"tag": "Книга",
 			"release": "Проект «Аве Мария»",
 			"publishedAt": "2026-08-04T20:51:56Z",
@@ -6168,12 +6183,6 @@
 			"tag": "imya-vetra",
 			"release": "imya-vetra",
 			"publishedAt": "2026-05-10T12:58:58Z",
-			"total": 26
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 26
 		},
 		{
