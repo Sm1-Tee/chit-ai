@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2026-12-31T00:23:44.252Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 10
+		},
+		{
 			"at": "2026-12-30T03:36:31.917Z",
 			"release": "Страхи мудреца. Том 2",
 			"tag": "Strakhi_mudretsa_Tom_2",
@@ -6112,8 +6121,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2026-12-30T18:59:05.157Z",
-	"total": 806,
+	"updatedAt": "2026-12-31T00:23:44.252Z",
+	"total": 807,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6153,15 +6162,15 @@
 			"total": 26
 		},
 		{
-			"tag": "Master_i_Margarita",
-			"release": "Мастер и Маргарита",
-			"publishedAt": "2026-05-10T14:49:21Z",
-			"total": 25
-		},
-		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 26
+		},
+		{
+			"tag": "Master_i_Margarita",
+			"release": "Мастер и Маргарита",
+			"publishedAt": "2026-05-10T14:49:21Z",
 			"total": 25
 		},
 		{
