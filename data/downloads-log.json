@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2027-01-01T18:04:36.965Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 18
+		},
+		{
 			"at": "2026-12-31T21:41:56.772Z",
 			"release": "Дюна",
 			"tag": "Dyuna",
@@ -6139,8 +6148,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2027-01-01T09:59:52.693Z",
-	"total": 809,
+	"updatedAt": "2027-01-01T18:04:36.965Z",
+	"total": 810,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6156,6 +6165,12 @@
 			"total": 28
 		},
 		{
+			"tag": "Dyuna",
+			"release": "Дюна",
+			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 28
+		},
+		{
 			"tag": "Вечера_на_хуторе_близ_Диканьки",
 			"release": "Вечера на хуторе близ Диканьки",
 			"publishedAt": "2026-07-05T18:38:06Z",
@@ -6165,12 +6180,6 @@
 			"tag": "Strakhi_mudretsa_Tom_2",
 			"release": "Страхи мудреца. Том 2",
 			"publishedAt": "2026-05-20T15:34:19Z",
-			"total": 27
-		},
-		{
-			"tag": "Dyuna",
-			"release": "Дюна",
-			"publishedAt": "2026-05-10T14:47:01Z",
 			"total": 27
 		},
 		{
