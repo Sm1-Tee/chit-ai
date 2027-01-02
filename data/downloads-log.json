@@ -1,6 +1,42 @@
 {
 	"events": [
 		{
+			"at": "2027-01-02T18:10:29.291Z",
+			"release": "Рождественская песнь",
+			"tag": "Christmas_Carol",
+			"asset": "Christmas-Carol-COLOR.epub",
+			"variant": "color",
+			"delta": 2,
+			"total": 2
+		},
+		{
+			"at": "2027-01-02T18:10:29.291Z",
+			"release": "Королевский убийца",
+			"tag": "Korolevskiy_ubiytsa",
+			"asset": "Korolevskiy_ubiytsa-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 8
+		},
+		{
+			"at": "2027-01-02T18:10:29.291Z",
+			"release": "Ученик убийцы ",
+			"tag": "Uchenik_ubiytsy",
+			"asset": "Uchenik_ubiytsy-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 17
+		},
+		{
+			"at": "2027-01-02T18:10:29.291Z",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"asset": "Esli_vse_koshki_v_mire_ischeznut-color.epub",
+			"variant": "color",
+			"delta": 1,
+			"total": 9
+		},
+		{
 			"at": "2027-01-02T12:00:03.669Z",
 			"release": "Дюна",
 			"tag": "Dyuna",
@@ -6247,8 +6283,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2027-01-02T12:00:03.669Z",
-	"total": 822,
+	"updatedAt": "2027-01-02T18:10:29.291Z",
+	"total": 827,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6306,15 +6342,15 @@
 			"total": 25
 		},
 		{
-			"tag": "Трудно_быть_богом",
-			"release": "Трудно быть богом",
-			"publishedAt": "2026-07-14T14:20:43Z",
-			"total": 24
-		},
-		{
 			"tag": "Uchenik_ubiytsy",
 			"release": "Ученик убийцы ",
 			"publishedAt": "2026-05-10T14:57:15Z",
+			"total": 25
+		},
+		{
+			"tag": "Трудно_быть_богом",
+			"release": "Трудно быть богом",
+			"publishedAt": "2026-07-14T14:20:43Z",
 			"total": 24
 		},
 		{
@@ -6372,9 +6408,21 @@
 			"total": 20
 		},
 		{
+			"tag": "Esli_vse_koshki_v_mire_ischeznut",
+			"release": "Esli_vse_koshki_v_mire_ischeznut",
+			"publishedAt": "2026-05-10T14:44:06Z",
+			"total": 19
+		},
+		{
 			"tag": "Побег_из_Шоушенка",
 			"release": "Побег из Шоушенка",
 			"publishedAt": "2026-07-25T16:49:08Z",
+			"total": 18
+		},
+		{
+			"tag": "Korolevskiy_ubiytsa",
+			"release": "Королевский убийца",
+			"publishedAt": "2026-06-03T22:54:17Z",
 			"total": 18
 		},
 		{
@@ -6382,18 +6430,6 @@
 			"release": "Хоббит, или Туда и обратно",
 			"publishedAt": "2026-05-10T13:31:42Z",
 			"total": 18
-		},
-		{
-			"tag": "Esli_vse_koshki_v_mire_ischeznut",
-			"release": "Esli_vse_koshki_v_mire_ischeznut",
-			"publishedAt": "2026-05-10T14:44:06Z",
-			"total": 18
-		},
-		{
-			"tag": "Korolevskiy_ubiytsa",
-			"release": "Королевский убийца",
-			"publishedAt": "2026-06-03T22:54:17Z",
-			"total": 17
 		},
 		{
 			"tag": "Prezhde_chem_ih_povesyat",
@@ -6520,6 +6556,12 @@
 			"release": "Сияние",
 			"publishedAt": "2026-12-27T21:35:53Z",
 			"total": 4
+		},
+		{
+			"tag": "Christmas_Carol",
+			"release": "Рождественская песнь",
+			"publishedAt": "2027-01-02T14:20:13Z",
+			"total": 2
 		},
 		{
 			"tag": "king_return",
