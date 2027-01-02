@@ -1,6 +1,15 @@
 {
 	"events": [
 		{
+			"at": "2027-01-02T12:00:03.669Z",
+			"release": "Дюна",
+			"tag": "Dyuna",
+			"asset": "Dyuna-bw.epub",
+			"variant": "bw",
+			"delta": 1,
+			"total": 11
+		},
+		{
 			"at": "2027-01-01T23:56:40.796Z",
 			"release": "Королевский убийца",
 			"tag": "Korolevskiy_ubiytsa",
@@ -6238,8 +6247,8 @@
 			"total": 2
 		}
 	],
-	"updatedAt": "2027-01-02T04:58:49.553Z",
-	"total": 821,
+	"updatedAt": "2027-01-02T12:00:03.669Z",
+	"total": 822,
 	"startedAt": "2026-07-29T17:47:00.295Z",
 	"totalsByRelease": [
 		{
@@ -6249,15 +6258,15 @@
 			"total": 42
 		},
 		{
-			"tag": "bratstvo_kolca",
-			"release": "Братство кольца",
-			"publishedAt": "2026-06-06T19:17:42Z",
-			"total": 28
-		},
-		{
 			"tag": "Dyuna",
 			"release": "Дюна",
 			"publishedAt": "2026-05-10T14:47:01Z",
+			"total": 29
+		},
+		{
+			"tag": "bratstvo_kolca",
+			"release": "Братство кольца",
+			"publishedAt": "2026-06-06T19:17:42Z",
 			"total": 28
 		},
 		{
